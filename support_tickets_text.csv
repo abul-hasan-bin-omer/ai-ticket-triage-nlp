@@ -1,0 +1,1501 @@
+ticket_id,description,category,priority
+1,Facing an issue since yesterday,Login,Low
+2,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,High
+3,"Something is not working, please check",Software Bug,Medium
+4,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,Medium
+5,Report in SharePoint shows wrong totals Please help urgently.,Software Bug,Low
+6,Error message appears when saving a record in payroll,Software Bug,Low
+7,Account locked after too many attempts on SharePoint Need this fixed asap.,Login,Low
+8,Disk space full on the inventory server Started this morning.,Server,High
+9,Account locked after too many attempts on inventory,Login,Medium
+10,Account locked after too many attempts on CRM,Login,Medium
+11,Report in payroll shows wrong totals This is affecting my work.,Software Bug,Low
+12,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,High
+13,Cannot connect to the office network from London office This is affecting my work.,Network,High
+14,I cannot log in to my SharePoint account Started this morning.,Login,Low
+15,"Need help, system is acting strange",Server,Medium
+16,Disk space full on the billing server Please help urgently.,Server,Medium
+17,Database server not responding for Jira Need this fixed asap.,Server,Medium
+18,Error message appears when saving a record in inventory,Software Bug,Medium
+19,Password reset link is not working for Jira Started this morning.,Login,Low
+20,Facing an issue since yesterday,Email,Low
+21,Emails are going to the spam folder,Email,Medium
+22,Emails are going to the spam folder Started this morning.,Email,Low
+23,Wifi is very slow in the London office Need this fixed asap.,Network,Medium
+24,Account locked after too many attempts on SharePoint Please help urgently.,Login,Low
+25,inventory server is down and clients cannot access it Started this morning.,Server,High
+26,Account locked after too many attempts on SharePoint Please help urgently.,Login,Medium
+27,I cannot log in to my CRM account,Login,Low
+28,Cannot send emails with large attachments Need this fixed asap.,Email,Low
+29,Cannot connect to the office network from London office This is affecting my work.,Network,Medium
+30,Report in billing shows wrong totals,Software Bug,Low
+31,Wifi is very slow in the London office Need this fixed asap.,Network,Medium
+32,"Need help, system is acting strange",Network,Low
+33,I cannot log in to my SharePoint account,Login,Low
+34,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,High
+35,Shared mailbox is not visible in Outlook Please help urgently.,Email,High
+36,Facing an issue since yesterday,Login,Medium
+37,Disk space full on the SharePoint server,Server,Medium
+38,Account locked after too many attempts on SharePoint Please help urgently.,Login,Low
+39,Cannot connect to the office network from third floor Please help urgently.,Network,Medium
+40,billing server is down and clients cannot access it,Server,High
+41,Outlook is not receiving new emails Please help urgently.,Email,Low
+42,Error message appears when saving a record in SharePoint,Software Bug,Medium
+43,Cannot connect to the office network from third floor This is affecting my work.,Network,Low
+44,payroll page does not load after the latest update This is affecting my work.,Software Bug,High
+45,VPN keeps disconnecting every few minutes,Network,Medium
+46,Password reset link is not working for CRM Please help urgently.,Login,Medium
+47,Password reset link is not working for billing Need this fixed asap.,Login,Low
+48,VPN keeps disconnecting every few minutes Started this morning.,Network,Medium
+49,Emails are going to the spam folder This is affecting my work.,Email,Low
+50,No internet connection in the conference room Started this morning.,Network,Low
+51,CRM server is down and clients cannot access it Need this fixed asap.,Server,High
+52,Outlook is not receiving new emails Need this fixed asap.,Email,Medium
+53,Database server not responding for CRM This is affecting my work.,Server,High
+54,Database server not responding for inventory Need this fixed asap.,Server,High
+55,payroll server is down and clients cannot access it,Server,High
+56,Password reset link is not working for HR portal Need this fixed asap.,Login,High
+57,No internet connection in the conference room Need this fixed asap.,Network,Low
+58,CRM crashes when I click the export button This is affecting my work.,Software Bug,Low
+59,"Something is not working, please check",Login,Low
+60,Disk space full on the inventory server Need this fixed asap.,Server,Medium
+61,Password reset link is not working for inventory This is affecting my work.,Login,Low
+62,Shared mailbox is not visible in Outlook This is affecting my work.,Email,Low
+63,HR portal server is down and clients cannot access it Please help urgently.,Server,High
+64,Two factor code not arriving for inventory login Please help urgently.,Login,Low
+65,No internet connection in the Hyderabad office Please help urgently.,Network,Medium
+66,Disk space full on the SharePoint server This is affecting my work.,Server,High
+67,VPN keeps disconnecting every few minutes Started this morning.,Network,Low
+68,Cannot connect to the office network from conference room Please help urgently.,Network,High
+69,"Something is not working, please check",Network,Low
+70,SharePoint crashes when I click the export button This is affecting my work.,Software Bug,High
+71,Emails are going to the spam folder This is affecting my work.,Email,Medium
+72,Wifi is very slow in the Hyderabad office Need this fixed asap.,Network,Low
+73,Report in billing shows wrong totals Started this morning.,Software Bug,Low
+74,Outlook is not receiving new emails,Email,Medium
+75,Cannot send emails with large attachments,Email,Medium
+76,Jira server is down and clients cannot access it Need this fixed asap.,Server,High
+77,Database server not responding for billing Need this fixed asap.,Server,High
+78,Cannot connect to the office network from London office Need this fixed asap.,Network,Low
+79,Outlook is not receiving new emails Please help urgently.,Email,Low
+80,Report in billing shows wrong totals Started this morning.,Software Bug,Low
+81,No internet connection in the Hyderabad office This is affecting my work.,Network,High
+82,Emails are going to the spam folder This is affecting my work.,Email,Medium
+83,No internet connection in the Hyderabad office Please help urgently.,Network,Medium
+84,billing crashes when I click the export button Need this fixed asap.,Software Bug,Low
+85,Cannot connect to the office network from third floor Please help urgently.,Network,Medium
+86,VPN keeps disconnecting every few minutes Started this morning.,Network,Medium
+87,Cannot connect to the office network from London office,Network,High
+88,Jira page does not load after the latest update Started this morning.,Software Bug,Medium
+89,Shared mailbox is not visible in Outlook Please help urgently.,Email,Medium
+90,Error message appears when saving a record in SharePoint Need this fixed asap.,Software Bug,Medium
+91,Report in billing shows wrong totals This is affecting my work.,Software Bug,Low
+92,Wifi is very slow in the Hyderabad office Please help urgently.,Network,High
+93,No internet connection in the London office,Network,High
+94,billing page does not load after the latest update Please help urgently.,Software Bug,Medium
+95,SharePoint crashes when I click the export button Started this morning.,Software Bug,Medium
+96,Account locked after too many attempts on SharePoint Started this morning.,Login,Low
+97,Cannot send emails with large attachments This is affecting my work.,Email,Low
+98,HR portal page does not load after the latest update Please help urgently.,Software Bug,Medium
+99,billing crashes when I click the export button,Software Bug,Low
+100,payroll page does not load after the latest update This is affecting my work.,Software Bug,Low
+101,HR portal page does not load after the latest update Started this morning.,Software Bug,Low
+102,Disk space full on the HR portal server Started this morning.,Server,High
+103,I cannot log in to my HR portal account,Login,Low
+104,Password reset link is not working for payroll Need this fixed asap.,Login,Medium
+105,Cannot connect to the office network from Hyderabad office Need this fixed asap.,Network,High
+106,Wifi is very slow in the conference room Please help urgently.,Network,Medium
+107,Outlook is not receiving new emails This is affecting my work.,Email,Low
+108,Account locked after too many attempts on inventory Started this morning.,Login,Medium
+109,"Need help, system is acting strange",Network,Medium
+110,Wifi is very slow in the Hyderabad office Need this fixed asap.,Network,Low
+111,Two factor code not arriving for Jira login,Login,Low
+112,Outlook is not receiving new emails Started this morning.,Email,Low
+113,Account locked after too many attempts on Jira Please help urgently.,Login,High
+114,Report in inventory shows wrong totals Started this morning.,Software Bug,High
+115,Report in HR portal shows wrong totals,Software Bug,Medium
+116,High CPU usage on the SharePoint production server Need this fixed asap.,Server,High
+117,Emails are going to the spam folder This is affecting my work.,Email,Medium
+118,Wifi is very slow in the conference room This is affecting my work.,Network,Low
+119,Database server not responding for inventory Need this fixed asap.,Server,High
+120,"Need help, system is acting strange",Network,Medium
+121,Error message appears when saving a record in Jira Started this morning.,Software Bug,High
+122,HR portal crashes when I click the export button Started this morning.,Software Bug,High
+123,Wifi is very slow in the conference room Started this morning.,Network,Medium
+124,Shared mailbox is not visible in Outlook This is affecting my work.,Email,Low
+125,No internet connection in the Hyderabad office Need this fixed asap.,Network,Medium
+126,Cannot connect to the office network from conference room,Network,Medium
+127,Wifi is very slow in the conference room,Network,High
+128,Outlook is not receiving new emails Please help urgently.,Email,Medium
+129,inventory crashes when I click the export button Started this morning.,Software Bug,Low
+130,Error message appears when saving a record in CRM Started this morning.,Software Bug,Medium
+131,Two factor code not arriving for billing login Need this fixed asap.,Login,Low
+132,Account locked after too many attempts on CRM,Login,Low
+133,Cannot send emails with large attachments Started this morning.,Email,Low
+134,HR portal page does not load after the latest update Need this fixed asap.,Software Bug,Medium
+135,Password reset link is not working for Jira This is affecting my work.,Login,High
+136,Password reset link is not working for inventory Please help urgently.,Login,Low
+137,Two factor code not arriving for HR portal login Please help urgently.,Login,Medium
+138,Disk space full on the CRM server This is affecting my work.,Server,High
+139,Cannot send emails with large attachments Need this fixed asap.,Email,Low
+140,Wifi is very slow in the London office,Network,High
+141,Account locked after too many attempts on inventory Started this morning.,Login,High
+142,Account locked after too many attempts on Jira This is affecting my work.,Login,Low
+143,Shared mailbox is not visible in Outlook Started this morning.,Email,Low
+144,CRM server is down and clients cannot access it Need this fixed asap.,Server,Medium
+145,Emails are going to the spam folder Please help urgently.,Email,Low
+146,HR portal page does not load after the latest update Need this fixed asap.,Software Bug,Low
+147,CRM page does not load after the latest update This is affecting my work.,Software Bug,Medium
+148,SharePoint crashes when I click the export button This is affecting my work.,Software Bug,Medium
+149,Report in Jira shows wrong totals Need this fixed asap.,Software Bug,Low
+150,Account locked after too many attempts on HR portal,Login,Low
+151,Jira crashes when I click the export button Started this morning.,Software Bug,High
+152,Account locked after too many attempts on inventory Started this morning.,Login,Low
+153,Password reset link is not working for HR portal Started this morning.,Login,Low
+154,"Need help, system is acting strange",Login,Low
+155,Cannot send emails with large attachments Need this fixed asap.,Email,High
+156,"Something is not working, please check",Software Bug,Low
+157,Error message appears when saving a record in billing Need this fixed asap.,Software Bug,Medium
+158,Disk space full on the billing server Started this morning.,Server,High
+159,Cannot send emails with large attachments,Email,Low
+160,Disk space full on the HR portal server,Server,High
+161,Disk space full on the SharePoint server Started this morning.,Server,Medium
+162,Emails are going to the spam folder Started this morning.,Email,Medium
+163,High CPU usage on the inventory production server Please help urgently.,Server,High
+164,"Need help, system is acting strange",Software Bug,Medium
+165,billing page does not load after the latest update Started this morning.,Software Bug,Low
+166,Account locked after too many attempts on SharePoint Started this morning.,Login,Medium
+167,Two factor code not arriving for CRM login Started this morning.,Login,Low
+168,Facing an issue since yesterday,Network,Low
+169,Disk space full on the Jira server This is affecting my work.,Server,Low
+170,Emails are going to the spam folder Need this fixed asap.,Email,Low
+171,Password reset link is not working for Jira Please help urgently.,Login,Medium
+172,I cannot log in to my SharePoint account Started this morning.,Login,Low
+173,VPN keeps disconnecting every few minutes,Network,Medium
+174,Disk space full on the payroll server Need this fixed asap.,Server,Medium
+175,Error message appears when saving a record in payroll,Software Bug,Medium
+176,Cannot send emails with large attachments Please help urgently.,Email,Low
+177,HR portal page does not load after the latest update Started this morning.,Software Bug,Medium
+178,High CPU usage on the CRM production server This is affecting my work.,Server,Medium
+179,Shared mailbox is not visible in Outlook Started this morning.,Email,High
+180,Disk space full on the SharePoint server,Server,Medium
+181,Wifi is very slow in the conference room This is affecting my work.,Network,Medium
+182,Two factor code not arriving for HR portal login Need this fixed asap.,Login,Low
+183,Two factor code not arriving for SharePoint login Please help urgently.,Login,High
+184,Cannot send emails with large attachments Need this fixed asap.,Email,Medium
+185,High CPU usage on the Jira production server,Server,Medium
+186,inventory server is down and clients cannot access it Please help urgently.,Server,High
+187,Account locked after too many attempts on Jira Please help urgently.,Login,Medium
+188,Wifi is very slow in the conference room Please help urgently.,Network,Medium
+189,Disk space full on the SharePoint server This is affecting my work.,Server,High
+190,I cannot log in to my payroll account Started this morning.,Login,Low
+191,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,Low
+192,Account locked after too many attempts on inventory This is affecting my work.,Login,Medium
+193,Two factor code not arriving for CRM login Need this fixed asap.,Login,High
+194,Cannot connect to the office network from conference room Started this morning.,Network,Medium
+195,I cannot log in to my HR portal account,Login,Low
+196,Password reset link is not working for billing This is affecting my work.,Login,Low
+197,Cannot send emails with large attachments Started this morning.,Email,Medium
+198,Emails are going to the spam folder Please help urgently.,Email,Medium
+199,Error message appears when saving a record in SharePoint,Software Bug,High
+200,Database server not responding for CRM This is affecting my work.,Server,High
+201,Cannot connect to the office network from London office Need this fixed asap.,Network,Medium
+202,Facing an issue since yesterday,Login,Low
+203,No internet connection in the London office Need this fixed asap.,Network,Low
+204,No internet connection in the London office Need this fixed asap.,Network,High
+205,Password reset link is not working for payroll Please help urgently.,Login,Medium
+206,I cannot log in to my payroll account This is affecting my work.,Login,Low
+207,VPN keeps disconnecting every few minutes,Network,Low
+208,VPN keeps disconnecting every few minutes Started this morning.,Network,Medium
+209,billing crashes when I click the export button Need this fixed asap.,Software Bug,Low
+210,Account locked after too many attempts on billing,Login,Low
+211,Jira page does not load after the latest update Started this morning.,Software Bug,Medium
+212,"Something is not working, please check",Software Bug,Medium
+213,payroll server is down and clients cannot access it Need this fixed asap.,Server,High
+214,Emails are going to the spam folder Started this morning.,Email,Low
+215,Outlook is not receiving new emails Need this fixed asap.,Email,Medium
+216,No internet connection in the conference room Started this morning.,Network,Medium
+217,HR portal crashes when I click the export button This is affecting my work.,Software Bug,Medium
+218,High CPU usage on the Jira production server,Server,High
+219,I cannot log in to my billing account This is affecting my work.,Login,Medium
+220,Wifi is very slow in the Hyderabad office Started this morning.,Network,High
+221,Disk space full on the SharePoint server This is affecting my work.,Server,High
+222,Outlook is not receiving new emails Please help urgently.,Email,Low
+223,HR portal crashes when I click the export button,Software Bug,Low
+224,Disk space full on the SharePoint server Need this fixed asap.,Server,Medium
+225,Facing an issue since yesterday,Server,Medium
+226,Database server not responding for CRM Please help urgently.,Server,Medium
+227,Outlook is not receiving new emails,Email,High
+228,Shared mailbox is not visible in Outlook Please help urgently.,Email,Low
+229,Database server not responding for SharePoint,Server,High
+230,VPN keeps disconnecting every few minutes This is affecting my work.,Network,Medium
+231,inventory page does not load after the latest update Started this morning.,Software Bug,Medium
+232,HR portal server is down and clients cannot access it,Server,High
+233,Disk space full on the inventory server,Server,High
+234,VPN keeps disconnecting every few minutes This is affecting my work.,Network,Medium
+235,Wifi is very slow in the conference room,Network,Low
+236,Two factor code not arriving for payroll login Started this morning.,Login,Medium
+237,Emails are going to the spam folder,Email,Low
+238,"Something is not working, please check",Software Bug,Low
+239,Disk space full on the Jira server This is affecting my work.,Server,High
+240,Account locked after too many attempts on payroll This is affecting my work.,Login,Low
+241,I cannot log in to my payroll account Need this fixed asap.,Login,High
+242,SharePoint page does not load after the latest update This is affecting my work.,Software Bug,High
+243,No internet connection in the Hyderabad office Need this fixed asap.,Network,High
+244,Emails are going to the spam folder Please help urgently.,Email,Low
+245,Password reset link is not working for payroll,Login,Low
+246,Cannot connect to the office network from third floor Need this fixed asap.,Network,High
+247,Emails are going to the spam folder,Email,Low
+248,Report in SharePoint shows wrong totals Need this fixed asap.,Software Bug,High
+249,I cannot log in to my HR portal account Started this morning.,Login,High
+250,Facing an issue since yesterday,Login,Medium
+251,I cannot log in to my inventory account Started this morning.,Login,Low
+252,Outlook is not receiving new emails This is affecting my work.,Email,Low
+253,Cannot send emails with large attachments,Email,Medium
+254,inventory server is down and clients cannot access it,Server,Medium
+255,Cannot connect to the office network from London office This is affecting my work.,Network,Low
+256,Disk space full on the billing server Need this fixed asap.,Server,High
+257,Account locked after too many attempts on CRM,Login,High
+258,Emails are going to the spam folder This is affecting my work.,Email,Medium
+259,Password reset link is not working for HR portal Started this morning.,Login,Medium
+260,VPN keeps disconnecting every few minutes This is affecting my work.,Network,Low
+261,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,Medium
+262,Facing an issue since yesterday,Server,High
+263,Wifi is very slow in the third floor Please help urgently.,Network,Low
+264,No internet connection in the conference room,Network,Medium
+265,Outlook is not receiving new emails Need this fixed asap.,Email,Medium
+266,No internet connection in the London office Need this fixed asap.,Network,High
+267,VPN keeps disconnecting every few minutes Please help urgently.,Network,Medium
+268,payroll page does not load after the latest update This is affecting my work.,Software Bug,Medium
+269,Error message appears when saving a record in HR portal Started this morning.,Software Bug,Medium
+270,Disk space full on the payroll server Need this fixed asap.,Server,Medium
+271,VPN keeps disconnecting every few minutes This is affecting my work.,Network,High
+272,Outlook is not receiving new emails Please help urgently.,Email,Medium
+273,High CPU usage on the SharePoint production server,Server,High
+274,Wifi is very slow in the third floor,Network,High
+275,Error message appears when saving a record in billing This is affecting my work.,Software Bug,Medium
+276,"Something is not working, please check",Network,Medium
+277,High CPU usage on the CRM production server Started this morning.,Server,High
+278,Cannot connect to the office network from Hyderabad office,Network,Medium
+279,Password reset link is not working for inventory,Login,Medium
+280,CRM server is down and clients cannot access it Started this morning.,Server,High
+281,Outlook is not receiving new emails Need this fixed asap.,Email,Medium
+282,"Need help, system is acting strange",Email,Low
+283,Cannot send emails with large attachments,Email,Low
+284,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,Low
+285,"Need help, system is acting strange",Server,High
+286,Outlook is not receiving new emails,Email,Low
+287,Report in Jira shows wrong totals This is affecting my work.,Software Bug,Medium
+288,I cannot log in to my SharePoint account Please help urgently.,Login,Medium
+289,Account locked after too many attempts on SharePoint Started this morning.,Login,Low
+290,Error message appears when saving a record in CRM,Software Bug,Medium
+291,High CPU usage on the CRM production server This is affecting my work.,Server,Low
+292,Shared mailbox is not visible in Outlook Please help urgently.,Email,Low
+293,SharePoint server is down and clients cannot access it This is affecting my work.,Server,High
+294,Two factor code not arriving for billing login Started this morning.,Login,Low
+295,Disk space full on the Jira server This is affecting my work.,Server,Medium
+296,Outlook is not receiving new emails,Email,Low
+297,Error message appears when saving a record in inventory This is affecting my work.,Software Bug,Medium
+298,"Need help, system is acting strange",Login,Low
+299,Disk space full on the payroll server This is affecting my work.,Server,High
+300,Facing an issue since yesterday,Software Bug,Low
+301,Emails are going to the spam folder,Email,Low
+302,Error message appears when saving a record in CRM Need this fixed asap.,Software Bug,Medium
+303,"Something is not working, please check",Software Bug,Medium
+304,Wifi is very slow in the third floor Need this fixed asap.,Network,Medium
+305,Two factor code not arriving for HR portal login Started this morning.,Login,Medium
+306,Account locked after too many attempts on billing This is affecting my work.,Login,High
+307,VPN keeps disconnecting every few minutes Started this morning.,Network,Medium
+308,Outlook is not receiving new emails Started this morning.,Email,Low
+309,Wifi is very slow in the third floor Please help urgently.,Network,High
+310,I cannot log in to my billing account Started this morning.,Login,Low
+311,Account locked after too many attempts on Jira,Login,Low
+312,Emails are going to the spam folder Please help urgently.,Email,Low
+313,payroll server is down and clients cannot access it Please help urgently.,Server,Low
+314,"Need help, system is acting strange",Software Bug,High
+315,Cannot send emails with large attachments,Email,Medium
+316,Disk space full on the inventory server Started this morning.,Server,High
+317,Facing an issue since yesterday,Email,Low
+318,Account locked after too many attempts on payroll Please help urgently.,Login,Low
+319,SharePoint crashes when I click the export button Need this fixed asap.,Software Bug,Low
+320,No internet connection in the London office This is affecting my work.,Network,Medium
+321,Outlook is not receiving new emails Need this fixed asap.,Email,Low
+322,Database server not responding for inventory Need this fixed asap.,Server,High
+323,No internet connection in the conference room Need this fixed asap.,Network,Medium
+324,I cannot log in to my CRM account Need this fixed asap.,Login,Low
+325,Disk space full on the inventory server Started this morning.,Server,High
+326,Emails are going to the spam folder Started this morning.,Email,Medium
+327,payroll server is down and clients cannot access it Started this morning.,Server,High
+328,Report in inventory shows wrong totals This is affecting my work.,Software Bug,Medium
+329,Database server not responding for billing This is affecting my work.,Server,High
+330,Emails are going to the spam folder,Email,Low
+331,High CPU usage on the CRM production server This is affecting my work.,Server,Medium
+332,payroll page does not load after the latest update This is affecting my work.,Software Bug,Medium
+333,Cannot send emails with large attachments Started this morning.,Email,Low
+334,Emails are going to the spam folder,Email,Low
+335,Error message appears when saving a record in payroll,Software Bug,Low
+336,Two factor code not arriving for HR portal login,Login,Low
+337,Report in Jira shows wrong totals Started this morning.,Software Bug,High
+338,"Something is not working, please check",Server,High
+339,Emails are going to the spam folder,Email,Low
+340,Report in SharePoint shows wrong totals Please help urgently.,Software Bug,Low
+341,Account locked after too many attempts on inventory Please help urgently.,Login,Low
+342,Cannot connect to the office network from Hyderabad office,Network,Medium
+343,Account locked after too many attempts on SharePoint Need this fixed asap.,Login,Low
+344,Error message appears when saving a record in HR portal Please help urgently.,Software Bug,Medium
+345,Report in inventory shows wrong totals Need this fixed asap.,Software Bug,Medium
+346,Emails are going to the spam folder This is affecting my work.,Email,Medium
+347,Disk space full on the inventory server,Server,High
+348,Cannot send emails with large attachments Need this fixed asap.,Email,Low
+349,payroll page does not load after the latest update,Software Bug,Medium
+350,Outlook is not receiving new emails Started this morning.,Email,Medium
+351,Disk space full on the Jira server Started this morning.,Server,High
+352,Shared mailbox is not visible in Outlook Please help urgently.,Email,Medium
+353,Emails are going to the spam folder Need this fixed asap.,Email,Medium
+354,Error message appears when saving a record in billing Need this fixed asap.,Software Bug,Low
+355,Database server not responding for inventory Please help urgently.,Server,Low
+356,Wifi is very slow in the conference room This is affecting my work.,Network,Medium
+357,Cannot connect to the office network from third floor This is affecting my work.,Network,Low
+358,Emails are going to the spam folder Need this fixed asap.,Email,Low
+359,Shared mailbox is not visible in Outlook Please help urgently.,Email,High
+360,"Need help, system is acting strange",Server,High
+361,Two factor code not arriving for Jira login Started this morning.,Login,Low
+362,Wifi is very slow in the conference room Please help urgently.,Network,Medium
+363,Password reset link is not working for payroll Need this fixed asap.,Login,Low
+364,VPN keeps disconnecting every few minutes This is affecting my work.,Network,Medium
+365,Error message appears when saving a record in CRM Started this morning.,Software Bug,High
+366,Error message appears when saving a record in SharePoint This is affecting my work.,Software Bug,Medium
+367,Jira server is down and clients cannot access it Need this fixed asap.,Server,High
+368,Password reset link is not working for billing,Login,High
+369,Error message appears when saving a record in Jira,Software Bug,Low
+370,I cannot log in to my HR portal account Started this morning.,Login,Low
+371,Cannot send emails with large attachments This is affecting my work.,Email,Low
+372,Wifi is very slow in the third floor This is affecting my work.,Network,Low
+373,Facing an issue since yesterday,Network,Low
+374,High CPU usage on the payroll production server Started this morning.,Server,High
+375,Shared mailbox is not visible in Outlook Please help urgently.,Email,Low
+376,No internet connection in the conference room Started this morning.,Network,Medium
+377,Wifi is very slow in the conference room Need this fixed asap.,Network,High
+378,"Need help, system is acting strange",Email,Low
+379,Jira server is down and clients cannot access it Started this morning.,Server,High
+380,Database server not responding for Jira This is affecting my work.,Server,Medium
+381,High CPU usage on the payroll production server Please help urgently.,Server,Medium
+382,Report in billing shows wrong totals Need this fixed asap.,Software Bug,Medium
+383,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,Medium
+384,"Need help, system is acting strange",Server,High
+385,"Need help, system is acting strange",Login,Medium
+386,Cannot send emails with large attachments Need this fixed asap.,Email,Medium
+387,Error message appears when saving a record in Jira,Software Bug,Low
+388,Outlook is not receiving new emails Need this fixed asap.,Email,Low
+389,inventory crashes when I click the export button This is affecting my work.,Software Bug,Medium
+390,I cannot log in to my Jira account Need this fixed asap.,Login,Medium
+391,Facing an issue since yesterday,Login,High
+392,I cannot log in to my CRM account,Login,Low
+393,High CPU usage on the SharePoint production server This is affecting my work.,Server,Medium
+394,billing page does not load after the latest update Need this fixed asap.,Software Bug,Medium
+395,Wifi is very slow in the London office Need this fixed asap.,Network,Medium
+396,Error message appears when saving a record in SharePoint,Software Bug,High
+397,Disk space full on the inventory server Please help urgently.,Server,High
+398,No internet connection in the London office,Network,Medium
+399,Two factor code not arriving for inventory login Please help urgently.,Login,Medium
+400,"Need help, system is acting strange",Network,High
+401,I cannot log in to my payroll account Started this morning.,Login,Low
+402,Error message appears when saving a record in SharePoint Please help urgently.,Software Bug,High
+403,Cannot send emails with large attachments Need this fixed asap.,Email,Low
+404,Emails are going to the spam folder Please help urgently.,Email,Medium
+405,Emails are going to the spam folder Need this fixed asap.,Email,Low
+406,Cannot send emails with large attachments Need this fixed asap.,Email,Medium
+407,Facing an issue since yesterday,Software Bug,Medium
+408,Report in Jira shows wrong totals Started this morning.,Software Bug,Low
+409,No internet connection in the third floor Please help urgently.,Network,High
+410,No internet connection in the third floor,Network,Low
+411,Shared mailbox is not visible in Outlook Started this morning.,Email,Low
+412,Wifi is very slow in the Hyderabad office Started this morning.,Network,High
+413,"Need help, system is acting strange",Server,High
+414,Facing an issue since yesterday,Network,Medium
+415,Outlook is not receiving new emails Started this morning.,Email,Medium
+416,Wifi is very slow in the Hyderabad office Please help urgently.,Network,Medium
+417,VPN keeps disconnecting every few minutes Please help urgently.,Network,Medium
+418,Shared mailbox is not visible in Outlook This is affecting my work.,Email,Low
+419,Report in HR portal shows wrong totals This is affecting my work.,Software Bug,Medium
+420,Shared mailbox is not visible in Outlook This is affecting my work.,Email,Medium
+421,Cannot connect to the office network from London office Please help urgently.,Network,High
+422,Two factor code not arriving for HR portal login Please help urgently.,Login,Medium
+423,High CPU usage on the billing production server This is affecting my work.,Server,Low
+424,billing page does not load after the latest update This is affecting my work.,Software Bug,Medium
+425,Cannot connect to the office network from Hyderabad office Need this fixed asap.,Network,Low
+426,I cannot log in to my SharePoint account,Login,Medium
+427,Error message appears when saving a record in CRM,Software Bug,Medium
+428,Wifi is very slow in the third floor Started this morning.,Network,High
+429,"Need help, system is acting strange",Login,Low
+430,"Need help, system is acting strange",Software Bug,Low
+431,Database server not responding for CRM Please help urgently.,Server,Medium
+432,Password reset link is not working for payroll Need this fixed asap.,Login,Medium
+433,Emails are going to the spam folder,Email,Medium
+434,Disk space full on the inventory server Please help urgently.,Server,Medium
+435,Jira server is down and clients cannot access it,Server,Low
+436,CRM page does not load after the latest update Please help urgently.,Software Bug,Medium
+437,Two factor code not arriving for Jira login Need this fixed asap.,Login,Low
+438,I cannot log in to my payroll account Need this fixed asap.,Login,Medium
+439,Jira crashes when I click the export button Need this fixed asap.,Software Bug,Medium
+440,Cannot send emails with large attachments,Email,Low
+441,Cannot connect to the office network from conference room Please help urgently.,Network,Low
+442,Shared mailbox is not visible in Outlook Started this morning.,Email,High
+443,VPN keeps disconnecting every few minutes,Network,Medium
+444,I cannot log in to my HR portal account This is affecting my work.,Login,Low
+445,Two factor code not arriving for billing login This is affecting my work.,Login,Medium
+446,Shared mailbox is not visible in Outlook,Email,High
+447,Cannot send emails with large attachments,Email,High
+448,High CPU usage on the Jira production server This is affecting my work.,Server,High
+449,HR portal server is down and clients cannot access it This is affecting my work.,Server,Medium
+450,payroll server is down and clients cannot access it Started this morning.,Server,Low
+451,Shared mailbox is not visible in Outlook,Email,Medium
+452,Database server not responding for SharePoint,Server,High
+453,Jira server is down and clients cannot access it Need this fixed asap.,Server,High
+454,Shared mailbox is not visible in Outlook This is affecting my work.,Email,High
+455,High CPU usage on the CRM production server Started this morning.,Server,Medium
+456,Disk space full on the SharePoint server This is affecting my work.,Server,High
+457,Disk space full on the inventory server Started this morning.,Server,Low
+458,I cannot log in to my billing account Need this fixed asap.,Login,Low
+459,Report in billing shows wrong totals Started this morning.,Software Bug,Low
+460,Emails are going to the spam folder Started this morning.,Email,Low
+461,Disk space full on the HR portal server Started this morning.,Server,Medium
+462,Emails are going to the spam folder Started this morning.,Email,Medium
+463,High CPU usage on the inventory production server Need this fixed asap.,Server,High
+464,Two factor code not arriving for Jira login Started this morning.,Login,Medium
+465,SharePoint server is down and clients cannot access it Started this morning.,Server,High
+466,No internet connection in the London office Started this morning.,Network,Medium
+467,"Need help, system is acting strange",Software Bug,Low
+468,inventory page does not load after the latest update This is affecting my work.,Software Bug,High
+469,Outlook is not receiving new emails This is affecting my work.,Email,Low
+470,VPN keeps disconnecting every few minutes This is affecting my work.,Network,High
+471,HR portal crashes when I click the export button Need this fixed asap.,Software Bug,Low
+472,Cannot send emails with large attachments Started this morning.,Email,High
+473,Error message appears when saving a record in HR portal Started this morning.,Software Bug,Low
+474,I cannot log in to my CRM account This is affecting my work.,Login,Medium
+475,High CPU usage on the inventory production server This is affecting my work.,Server,High
+476,"Need help, system is acting strange",Software Bug,High
+477,Report in CRM shows wrong totals,Software Bug,Low
+478,High CPU usage on the Jira production server Need this fixed asap.,Server,High
+479,Wifi is very slow in the third floor Started this morning.,Network,High
+480,No internet connection in the third floor Started this morning.,Network,Medium
+481,Password reset link is not working for billing Started this morning.,Login,Medium
+482,Password reset link is not working for HR portal Need this fixed asap.,Login,Medium
+483,Password reset link is not working for HR portal Please help urgently.,Login,Low
+484,inventory page does not load after the latest update Need this fixed asap.,Software Bug,Medium
+485,HR portal crashes when I click the export button Started this morning.,Software Bug,Medium
+486,Emails are going to the spam folder Please help urgently.,Email,High
+487,Database server not responding for CRM This is affecting my work.,Server,Low
+488,Cannot connect to the office network from London office Need this fixed asap.,Network,Medium
+489,Jira page does not load after the latest update Need this fixed asap.,Software Bug,High
+490,No internet connection in the conference room Started this morning.,Network,High
+491,Facing an issue since yesterday,Email,Low
+492,Password reset link is not working for SharePoint Need this fixed asap.,Login,Medium
+493,Shared mailbox is not visible in Outlook Started this morning.,Email,Low
+494,inventory crashes when I click the export button Please help urgently.,Software Bug,Low
+495,"Something is not working, please check",Server,High
+496,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,Low
+497,Outlook is not receiving new emails Need this fixed asap.,Email,Low
+498,Two factor code not arriving for inventory login Started this morning.,Login,Low
+499,Password reset link is not working for HR portal Started this morning.,Login,High
+500,billing server is down and clients cannot access it Please help urgently.,Server,High
+501,Wifi is very slow in the third floor Please help urgently.,Network,Medium
+502,Cannot send emails with large attachments,Email,Low
+503,Emails are going to the spam folder This is affecting my work.,Email,Low
+504,Database server not responding for SharePoint Please help urgently.,Server,High
+505,Report in SharePoint shows wrong totals Please help urgently.,Software Bug,Medium
+506,Wifi is very slow in the London office Started this morning.,Network,Low
+507,Report in Jira shows wrong totals Started this morning.,Software Bug,High
+508,"Something is not working, please check",Software Bug,High
+509,Report in Jira shows wrong totals Started this morning.,Software Bug,High
+510,SharePoint crashes when I click the export button Started this morning.,Software Bug,Medium
+511,Disk space full on the payroll server Please help urgently.,Server,High
+512,Report in HR portal shows wrong totals Need this fixed asap.,Software Bug,Medium
+513,CRM crashes when I click the export button Started this morning.,Software Bug,High
+514,Password reset link is not working for billing,Login,Medium
+515,Error message appears when saving a record in Jira Please help urgently.,Software Bug,Low
+516,Facing an issue since yesterday,Server,Low
+517,"Need help, system is acting strange",Server,Medium
+518,"Need help, system is acting strange",Network,High
+519,High CPU usage on the billing production server,Server,High
+520,I cannot log in to my payroll account Need this fixed asap.,Login,Low
+521,"Need help, system is acting strange",Software Bug,Medium
+522,Disk space full on the Jira server Started this morning.,Server,Medium
+523,I cannot log in to my Jira account,Login,High
+524,Database server not responding for payroll Please help urgently.,Server,High
+525,"Need help, system is acting strange",Network,High
+526,Password reset link is not working for billing Please help urgently.,Login,Low
+527,Cannot connect to the office network from London office,Network,Medium
+528,I cannot log in to my inventory account This is affecting my work.,Login,Low
+529,Error message appears when saving a record in payroll,Software Bug,Low
+530,Wifi is very slow in the Hyderabad office This is affecting my work.,Network,High
+531,No internet connection in the third floor This is affecting my work.,Network,High
+532,Password reset link is not working for billing,Login,High
+533,VPN keeps disconnecting every few minutes This is affecting my work.,Network,High
+534,Disk space full on the HR portal server Started this morning.,Server,High
+535,"Something is not working, please check",Login,Medium
+536,I cannot log in to my CRM account Need this fixed asap.,Login,High
+537,Disk space full on the billing server,Server,High
+538,Cannot send emails with large attachments This is affecting my work.,Email,Low
+539,Password reset link is not working for SharePoint Need this fixed asap.,Login,Low
+540,HR portal server is down and clients cannot access it Please help urgently.,Server,Medium
+541,Two factor code not arriving for CRM login Need this fixed asap.,Login,High
+542,"Need help, system is acting strange",Email,Medium
+543,No internet connection in the Hyderabad office Please help urgently.,Network,Medium
+544,Report in payroll shows wrong totals Please help urgently.,Software Bug,Medium
+545,SharePoint server is down and clients cannot access it This is affecting my work.,Server,High
+546,HR portal crashes when I click the export button Started this morning.,Software Bug,Medium
+547,billing crashes when I click the export button This is affecting my work.,Software Bug,Low
+548,VPN keeps disconnecting every few minutes Please help urgently.,Network,Medium
+549,"Something is not working, please check",Email,Low
+550,Facing an issue since yesterday,Network,High
+551,Error message appears when saving a record in SharePoint Need this fixed asap.,Software Bug,Medium
+552,Error message appears when saving a record in billing This is affecting my work.,Software Bug,High
+553,I cannot log in to my inventory account Please help urgently.,Login,Medium
+554,VPN keeps disconnecting every few minutes Started this morning.,Network,Medium
+555,Database server not responding for HR portal Need this fixed asap.,Server,High
+556,"Something is not working, please check",Software Bug,Medium
+557,Database server not responding for Jira Started this morning.,Server,Medium
+558,Disk space full on the SharePoint server Need this fixed asap.,Server,Low
+559,Cannot connect to the office network from London office Need this fixed asap.,Network,High
+560,HR portal server is down and clients cannot access it Started this morning.,Server,High
+561,High CPU usage on the billing production server,Server,High
+562,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,Medium
+563,Report in billing shows wrong totals Need this fixed asap.,Software Bug,Low
+564,Two factor code not arriving for CRM login Started this morning.,Login,Low
+565,Wifi is very slow in the conference room Started this morning.,Network,Medium
+566,Database server not responding for payroll Please help urgently.,Server,High
+567,VPN keeps disconnecting every few minutes Please help urgently.,Network,Medium
+568,CRM page does not load after the latest update Please help urgently.,Software Bug,Medium
+569,Report in SharePoint shows wrong totals,Software Bug,High
+570,Wifi is very slow in the Hyderabad office Please help urgently.,Network,Medium
+571,High CPU usage on the HR portal production server Need this fixed asap.,Server,High
+572,Account locked after too many attempts on SharePoint,Login,Medium
+573,Error message appears when saving a record in CRM,Software Bug,Medium
+574,VPN keeps disconnecting every few minutes Please help urgently.,Network,Medium
+575,Wifi is very slow in the Hyderabad office Need this fixed asap.,Network,High
+576,Outlook is not receiving new emails Please help urgently.,Email,High
+577,SharePoint crashes when I click the export button,Software Bug,Low
+578,I cannot log in to my payroll account Started this morning.,Login,High
+579,"Need help, system is acting strange",Software Bug,Medium
+580,Error message appears when saving a record in payroll This is affecting my work.,Software Bug,Low
+581,inventory crashes when I click the export button This is affecting my work.,Software Bug,Medium
+582,CRM page does not load after the latest update This is affecting my work.,Software Bug,High
+583,Error message appears when saving a record in Jira Need this fixed asap.,Software Bug,Medium
+584,Account locked after too many attempts on billing This is affecting my work.,Login,Low
+585,Shared mailbox is not visible in Outlook,Email,Medium
+586,SharePoint server is down and clients cannot access it,Server,Medium
+587,Error message appears when saving a record in payroll Please help urgently.,Software Bug,Low
+588,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,Low
+589,Error message appears when saving a record in payroll Need this fixed asap.,Software Bug,Low
+590,Database server not responding for inventory This is affecting my work.,Server,Medium
+591,Cannot send emails with large attachments Need this fixed asap.,Email,Low
+592,CRM server is down and clients cannot access it Please help urgently.,Server,High
+593,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,Low
+594,Wifi is very slow in the London office This is affecting my work.,Network,Medium
+595,"Need help, system is acting strange",Login,Medium
+596,Wifi is very slow in the conference room Started this morning.,Network,Medium
+597,Emails are going to the spam folder Please help urgently.,Email,Medium
+598,Jira page does not load after the latest update Please help urgently.,Software Bug,Low
+599,Emails are going to the spam folder Started this morning.,Email,Low
+600,Database server not responding for payroll,Server,Low
+601,Outlook is not receiving new emails Need this fixed asap.,Email,Low
+602,VPN keeps disconnecting every few minutes This is affecting my work.,Network,Medium
+603,Account locked after too many attempts on payroll This is affecting my work.,Login,Low
+604,"Something is not working, please check",Software Bug,Low
+605,Wifi is very slow in the Hyderabad office,Network,Low
+606,Two factor code not arriving for payroll login Started this morning.,Login,Low
+607,CRM page does not load after the latest update Need this fixed asap.,Software Bug,Low
+608,VPN keeps disconnecting every few minutes This is affecting my work.,Network,Medium
+609,I cannot log in to my CRM account Please help urgently.,Login,Medium
+610,inventory crashes when I click the export button This is affecting my work.,Software Bug,Medium
+611,Shared mailbox is not visible in Outlook Started this morning.,Email,Low
+612,Cannot connect to the office network from Hyderabad office,Network,High
+613,High CPU usage on the billing production server This is affecting my work.,Server,High
+614,billing server is down and clients cannot access it Please help urgently.,Server,Low
+615,Two factor code not arriving for CRM login Need this fixed asap.,Login,Medium
+616,payroll crashes when I click the export button This is affecting my work.,Software Bug,High
+617,I cannot log in to my HR portal account Started this morning.,Login,Low
+618,Report in CRM shows wrong totals Please help urgently.,Software Bug,Low
+619,Database server not responding for payroll,Server,High
+620,Database server not responding for payroll Need this fixed asap.,Server,High
+621,I cannot log in to my CRM account Need this fixed asap.,Login,Low
+622,Error message appears when saving a record in inventory Started this morning.,Software Bug,Low
+623,Shared mailbox is not visible in Outlook Started this morning.,Email,Low
+624,"Need help, system is acting strange",Server,High
+625,Password reset link is not working for CRM Please help urgently.,Login,Medium
+626,No internet connection in the Hyderabad office Started this morning.,Network,Medium
+627,Two factor code not arriving for payroll login Need this fixed asap.,Login,Low
+628,CRM server is down and clients cannot access it Need this fixed asap.,Server,High
+629,Report in inventory shows wrong totals,Software Bug,Low
+630,Shared mailbox is not visible in Outlook Please help urgently.,Email,Low
+631,VPN keeps disconnecting every few minutes This is affecting my work.,Network,High
+632,Shared mailbox is not visible in Outlook Started this morning.,Email,Medium
+633,Outlook is not receiving new emails Started this morning.,Email,Low
+634,Cannot connect to the office network from third floor This is affecting my work.,Network,Medium
+635,Facing an issue since yesterday,Network,Low
+636,HR portal server is down and clients cannot access it This is affecting my work.,Server,High
+637,SharePoint server is down and clients cannot access it Please help urgently.,Server,High
+638,Disk space full on the SharePoint server This is affecting my work.,Server,Medium
+639,payroll crashes when I click the export button Please help urgently.,Software Bug,Low
+640,Report in SharePoint shows wrong totals Need this fixed asap.,Software Bug,Medium
+641,"Need help, system is acting strange",Network,Low
+642,Outlook is not receiving new emails Please help urgently.,Email,Low
+643,Two factor code not arriving for CRM login Please help urgently.,Login,Low
+644,Disk space full on the inventory server,Server,Medium
+645,Two factor code not arriving for inventory login Please help urgently.,Login,Low
+646,Report in HR portal shows wrong totals This is affecting my work.,Software Bug,High
+647,Two factor code not arriving for CRM login Need this fixed asap.,Login,Medium
+648,No internet connection in the London office This is affecting my work.,Network,Medium
+649,billing crashes when I click the export button Please help urgently.,Software Bug,Medium
+650,Cannot send emails with large attachments This is affecting my work.,Email,Low
+651,Report in billing shows wrong totals Please help urgently.,Software Bug,Low
+652,inventory page does not load after the latest update,Software Bug,Medium
+653,Emails are going to the spam folder This is affecting my work.,Email,Low
+654,Account locked after too many attempts on HR portal This is affecting my work.,Login,Medium
+655,Database server not responding for payroll Need this fixed asap.,Server,High
+656,Cannot connect to the office network from conference room Please help urgently.,Network,Low
+657,Account locked after too many attempts on HR portal Started this morning.,Login,Low
+658,Error message appears when saving a record in HR portal Need this fixed asap.,Software Bug,Medium
+659,Report in inventory shows wrong totals Please help urgently.,Software Bug,Medium
+660,Outlook is not receiving new emails This is affecting my work.,Email,Low
+661,Cannot send emails with large attachments,Email,Low
+662,Wifi is very slow in the conference room This is affecting my work.,Network,High
+663,Disk space full on the SharePoint server Started this morning.,Server,High
+664,I cannot log in to my billing account Need this fixed asap.,Login,Low
+665,Two factor code not arriving for inventory login Started this morning.,Login,Low
+666,Password reset link is not working for payroll This is affecting my work.,Login,Low
+667,payroll page does not load after the latest update Please help urgently.,Software Bug,Low
+668,Password reset link is not working for HR portal,Login,Low
+669,Error message appears when saving a record in inventory Started this morning.,Software Bug,Low
+670,Two factor code not arriving for Jira login Started this morning.,Login,Low
+671,CRM page does not load after the latest update Need this fixed asap.,Software Bug,Low
+672,VPN keeps disconnecting every few minutes,Network,High
+673,Password reset link is not working for payroll This is affecting my work.,Login,Low
+674,Wifi is very slow in the Hyderabad office,Network,Medium
+675,Disk space full on the Jira server Started this morning.,Server,High
+676,Cannot connect to the office network from London office Please help urgently.,Network,High
+677,"Something is not working, please check",Software Bug,Low
+678,VPN keeps disconnecting every few minutes,Network,Medium
+679,billing server is down and clients cannot access it Need this fixed asap.,Server,High
+680,"Something is not working, please check",Email,Medium
+681,I cannot log in to my CRM account Started this morning.,Login,Medium
+682,Report in billing shows wrong totals Please help urgently.,Software Bug,Low
+683,I cannot log in to my Jira account Need this fixed asap.,Login,Low
+684,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,Medium
+685,Outlook is not receiving new emails Started this morning.,Email,High
+686,Wifi is very slow in the London office This is affecting my work.,Network,Medium
+687,inventory crashes when I click the export button Please help urgently.,Software Bug,Medium
+688,CRM crashes when I click the export button,Software Bug,Low
+689,Cannot send emails with large attachments,Email,Medium
+690,Disk space full on the HR portal server Started this morning.,Server,Medium
+691,"Something is not working, please check",Login,Low
+692,Account locked after too many attempts on SharePoint Started this morning.,Login,Low
+693,"Something is not working, please check",Login,Medium
+694,Password reset link is not working for HR portal Started this morning.,Login,Low
+695,Outlook is not receiving new emails Please help urgently.,Email,Low
+696,Two factor code not arriving for HR portal login Started this morning.,Login,Medium
+697,Error message appears when saving a record in CRM,Software Bug,Low
+698,Cannot connect to the office network from third floor Please help urgently.,Network,Medium
+699,Emails are going to the spam folder Please help urgently.,Email,Low
+700,billing crashes when I click the export button,Software Bug,Medium
+701,Account locked after too many attempts on CRM This is affecting my work.,Login,Medium
+702,Outlook is not receiving new emails Started this morning.,Email,Low
+703,Disk space full on the payroll server,Server,Medium
+704,Cannot connect to the office network from third floor Please help urgently.,Network,Low
+705,Account locked after too many attempts on payroll This is affecting my work.,Login,Low
+706,Two factor code not arriving for billing login,Login,High
+707,CRM page does not load after the latest update Started this morning.,Software Bug,Medium
+708,Disk space full on the Jira server,Server,High
+709,SharePoint crashes when I click the export button Need this fixed asap.,Software Bug,Low
+710,Cannot send emails with large attachments This is affecting my work.,Email,Medium
+711,High CPU usage on the SharePoint production server This is affecting my work.,Server,High
+712,Shared mailbox is not visible in Outlook Started this morning.,Email,Low
+713,"Need help, system is acting strange",Login,Low
+714,Facing an issue since yesterday,Network,Medium
+715,Database server not responding for Jira,Server,Medium
+716,Cannot connect to the office network from conference room Need this fixed asap.,Network,High
+717,Cannot connect to the office network from third floor Please help urgently.,Network,High
+718,Disk space full on the CRM server Started this morning.,Server,High
+719,Error message appears when saving a record in billing Need this fixed asap.,Software Bug,Low
+720,Two factor code not arriving for SharePoint login Need this fixed asap.,Login,Medium
+721,No internet connection in the London office,Network,High
+722,Report in inventory shows wrong totals Started this morning.,Software Bug,Low
+723,Cannot send emails with large attachments This is affecting my work.,Email,Low
+724,High CPU usage on the payroll production server Need this fixed asap.,Server,High
+725,Emails are going to the spam folder Please help urgently.,Email,Low
+726,Wifi is very slow in the conference room Please help urgently.,Network,High
+727,Wifi is very slow in the Hyderabad office This is affecting my work.,Network,Low
+728,Shared mailbox is not visible in Outlook Started this morning.,Email,Medium
+729,I cannot log in to my billing account,Login,Low
+730,Password reset link is not working for HR portal Please help urgently.,Login,Low
+731,Account locked after too many attempts on payroll This is affecting my work.,Login,Low
+732,Error message appears when saving a record in Jira Please help urgently.,Software Bug,High
+733,Emails are going to the spam folder Started this morning.,Email,Medium
+734,Report in inventory shows wrong totals,Software Bug,Medium
+735,Disk space full on the SharePoint server This is affecting my work.,Server,Medium
+736,Cannot send emails with large attachments This is affecting my work.,Email,Medium
+737,payroll crashes when I click the export button Need this fixed asap.,Software Bug,Medium
+738,Two factor code not arriving for HR portal login Please help urgently.,Login,Medium
+739,Wifi is very slow in the conference room Started this morning.,Network,Medium
+740,Facing an issue since yesterday,Network,Medium
+741,"Need help, system is acting strange",Email,Low
+742,Emails are going to the spam folder,Email,Low
+743,High CPU usage on the inventory production server Need this fixed asap.,Server,High
+744,Cannot connect to the office network from conference room Please help urgently.,Network,Medium
+745,Wifi is very slow in the conference room Please help urgently.,Network,Medium
+746,Outlook is not receiving new emails Started this morning.,Email,Medium
+747,No internet connection in the conference room Started this morning.,Network,Medium
+748,Account locked after too many attempts on CRM Need this fixed asap.,Login,Medium
+749,Outlook is not receiving new emails This is affecting my work.,Email,High
+750,"Something is not working, please check",Email,Medium
+751,VPN keeps disconnecting every few minutes Please help urgently.,Network,Low
+752,Cannot connect to the office network from Hyderabad office Please help urgently.,Network,High
+753,Shared mailbox is not visible in Outlook Please help urgently.,Email,Medium
+754,Account locked after too many attempts on CRM,Login,Low
+755,Account locked after too many attempts on inventory Need this fixed asap.,Login,Low
+756,Cannot connect to the office network from third floor Started this morning.,Network,High
+757,Jira page does not load after the latest update Need this fixed asap.,Software Bug,Medium
+758,I cannot log in to my SharePoint account,Login,Medium
+759,HR portal server is down and clients cannot access it Need this fixed asap.,Server,High
+760,Two factor code not arriving for billing login,Login,Medium
+761,Error message appears when saving a record in payroll Need this fixed asap.,Software Bug,Low
+762,High CPU usage on the HR portal production server,Server,Medium
+763,Cannot send emails with large attachments,Email,Low
+764,Outlook is not receiving new emails This is affecting my work.,Email,Medium
+765,No internet connection in the London office Please help urgently.,Network,Low
+766,Cannot send emails with large attachments Need this fixed asap.,Email,Low
+767,Two factor code not arriving for Jira login This is affecting my work.,Login,Medium
+768,Password reset link is not working for Jira This is affecting my work.,Login,Medium
+769,High CPU usage on the CRM production server Need this fixed asap.,Server,Medium
+770,Account locked after too many attempts on billing This is affecting my work.,Login,Medium
+771,Cannot send emails with large attachments This is affecting my work.,Email,Low
+772,Report in payroll shows wrong totals Started this morning.,Software Bug,High
+773,High CPU usage on the Jira production server Started this morning.,Server,Medium
+774,Report in billing shows wrong totals Please help urgently.,Software Bug,Medium
+775,Facing an issue since yesterday,Email,Medium
+776,No internet connection in the Hyderabad office,Network,Low
+777,I cannot log in to my SharePoint account Need this fixed asap.,Login,Low
+778,Wifi is very slow in the third floor Please help urgently.,Network,High
+779,Database server not responding for payroll Need this fixed asap.,Server,High
+780,Facing an issue since yesterday,Email,Medium
+781,"Something is not working, please check",Email,Medium
+782,Cannot send emails with large attachments Please help urgently.,Email,Low
+783,Cannot send emails with large attachments This is affecting my work.,Email,Low
+784,Two factor code not arriving for payroll login This is affecting my work.,Login,Low
+785,High CPU usage on the inventory production server Started this morning.,Server,Medium
+786,CRM crashes when I click the export button,Software Bug,High
+787,Emails are going to the spam folder Need this fixed asap.,Email,Low
+788,Shared mailbox is not visible in Outlook This is affecting my work.,Email,Low
+789,Outlook is not receiving new emails Started this morning.,Email,Low
+790,Wifi is very slow in the conference room Started this morning.,Network,High
+791,inventory crashes when I click the export button Started this morning.,Software Bug,Low
+792,Wifi is very slow in the London office Please help urgently.,Network,Medium
+793,VPN keeps disconnecting every few minutes Started this morning.,Network,Medium
+794,Disk space full on the Jira server Started this morning.,Server,High
+795,Cannot connect to the office network from London office,Network,Low
+796,No internet connection in the Hyderabad office Need this fixed asap.,Network,High
+797,Facing an issue since yesterday,Network,High
+798,Cannot connect to the office network from Hyderabad office This is affecting my work.,Network,Medium
+799,Two factor code not arriving for SharePoint login Please help urgently.,Login,Medium
+800,No internet connection in the London office Need this fixed asap.,Network,High
+801,Emails are going to the spam folder Please help urgently.,Email,Medium
+802,CRM crashes when I click the export button Need this fixed asap.,Software Bug,Low
+803,Cannot send emails with large attachments Please help urgently.,Email,Low
+804,SharePoint crashes when I click the export button,Software Bug,Medium
+805,SharePoint crashes when I click the export button Need this fixed asap.,Software Bug,Medium
+806,Jira crashes when I click the export button Please help urgently.,Software Bug,Medium
+807,HR portal page does not load after the latest update Started this morning.,Software Bug,High
+808,No internet connection in the Hyderabad office This is affecting my work.,Network,High
+809,Shared mailbox is not visible in Outlook,Email,Low
+810,I cannot log in to my inventory account Started this morning.,Login,Low
+811,Wifi is very slow in the conference room,Network,High
+812,Wifi is very slow in the third floor Need this fixed asap.,Network,High
+813,Disk space full on the SharePoint server Started this morning.,Server,Medium
+814,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,High
+815,Emails are going to the spam folder Started this morning.,Email,Medium
+816,VPN keeps disconnecting every few minutes Started this morning.,Network,Medium
+817,Cannot connect to the office network from conference room Need this fixed asap.,Network,Medium
+818,Outlook is not receiving new emails,Email,Low
+819,Two factor code not arriving for inventory login,Login,Low
+820,Account locked after too many attempts on CRM Started this morning.,Login,Low
+821,Report in Jira shows wrong totals Please help urgently.,Software Bug,High
+822,Error message appears when saving a record in SharePoint Please help urgently.,Software Bug,Low
+823,Password reset link is not working for inventory,Login,Low
+824,payroll server is down and clients cannot access it This is affecting my work.,Server,Medium
+825,billing page does not load after the latest update Need this fixed asap.,Software Bug,Medium
+826,I cannot log in to my CRM account Need this fixed asap.,Login,High
+827,Emails are going to the spam folder Started this morning.,Email,Low
+828,Report in payroll shows wrong totals Need this fixed asap.,Software Bug,Medium
+829,Account locked after too many attempts on HR portal Need this fixed asap.,Login,Medium
+830,Database server not responding for Jira Started this morning.,Server,High
+831,Cannot send emails with large attachments Started this morning.,Email,Low
+832,billing crashes when I click the export button This is affecting my work.,Software Bug,Medium
+833,Password reset link is not working for Jira This is affecting my work.,Login,Low
+834,Jira crashes when I click the export button Please help urgently.,Software Bug,Low
+835,"Need help, system is acting strange",Server,High
+836,"Something is not working, please check",Server,High
+837,Error message appears when saving a record in inventory Please help urgently.,Software Bug,High
+838,No internet connection in the London office This is affecting my work.,Network,Medium
+839,No internet connection in the conference room Please help urgently.,Network,Medium
+840,I cannot log in to my Jira account Need this fixed asap.,Login,Medium
+841,I cannot log in to my SharePoint account This is affecting my work.,Login,Low
+842,Emails are going to the spam folder Need this fixed asap.,Email,Medium
+843,High CPU usage on the CRM production server Started this morning.,Server,Medium
+844,Facing an issue since yesterday,Email,High
+845,Error message appears when saving a record in billing Need this fixed asap.,Software Bug,Low
+846,CRM crashes when I click the export button Started this morning.,Software Bug,Medium
+847,Emails are going to the spam folder Please help urgently.,Email,Low
+848,Emails are going to the spam folder This is affecting my work.,Email,High
+849,No internet connection in the conference room This is affecting my work.,Network,Medium
+850,Error message appears when saving a record in inventory Need this fixed asap.,Software Bug,Medium
+851,Wifi is very slow in the London office Need this fixed asap.,Network,Low
+852,Error message appears when saving a record in payroll Started this morning.,Software Bug,Medium
+853,Two factor code not arriving for payroll login Started this morning.,Login,Low
+854,billing server is down and clients cannot access it Please help urgently.,Server,High
+855,Account locked after too many attempts on billing Started this morning.,Login,Low
+856,Database server not responding for inventory This is affecting my work.,Server,Medium
+857,Account locked after too many attempts on SharePoint Need this fixed asap.,Login,Low
+858,Cannot send emails with large attachments This is affecting my work.,Email,Low
+859,Disk space full on the SharePoint server,Server,High
+860,Jira page does not load after the latest update Please help urgently.,Software Bug,Low
+861,Disk space full on the SharePoint server,Server,High
+862,Wifi is very slow in the conference room This is affecting my work.,Network,Medium
+863,Emails are going to the spam folder Need this fixed asap.,Email,Low
+864,Shared mailbox is not visible in Outlook,Email,Low
+865,Wifi is very slow in the Hyderabad office Please help urgently.,Network,Medium
+866,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,Medium
+867,Facing an issue since yesterday,Login,Low
+868,Outlook is not receiving new emails Need this fixed asap.,Email,Low
+869,Facing an issue since yesterday,Network,High
+870,Database server not responding for billing Please help urgently.,Server,High
+871,Outlook is not receiving new emails This is affecting my work.,Email,Low
+872,Report in inventory shows wrong totals Please help urgently.,Software Bug,Low
+873,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,Medium
+874,Emails are going to the spam folder,Email,Low
+875,HR portal page does not load after the latest update This is affecting my work.,Software Bug,Low
+876,"Something is not working, please check",Login,Low
+877,Jira server is down and clients cannot access it Started this morning.,Server,High
+878,Facing an issue since yesterday,Server,High
+879,inventory server is down and clients cannot access it Please help urgently.,Server,Low
+880,billing page does not load after the latest update Please help urgently.,Software Bug,Low
+881,Error message appears when saving a record in HR portal Started this morning.,Software Bug,Low
+882,Wifi is very slow in the conference room Started this morning.,Network,Medium
+883,No internet connection in the conference room,Network,Low
+884,Report in Jira shows wrong totals Please help urgently.,Software Bug,Low
+885,"Something is not working, please check",Server,High
+886,"Something is not working, please check",Email,Low
+887,Disk space full on the Jira server Please help urgently.,Server,High
+888,Two factor code not arriving for payroll login Started this morning.,Login,Low
+889,Disk space full on the HR portal server,Server,Low
+890,"Something is not working, please check",Server,Medium
+891,Two factor code not arriving for CRM login Please help urgently.,Login,Medium
+892,Wifi is very slow in the third floor,Network,High
+893,Password reset link is not working for billing Please help urgently.,Login,Medium
+894,I cannot log in to my inventory account Started this morning.,Login,Low
+895,Report in HR portal shows wrong totals,Software Bug,Medium
+896,Emails are going to the spam folder Please help urgently.,Email,Low
+897,High CPU usage on the CRM production server Started this morning.,Server,Medium
+898,Facing an issue since yesterday,Server,High
+899,Cannot send emails with large attachments Need this fixed asap.,Email,Low
+900,Error message appears when saving a record in HR portal Please help urgently.,Software Bug,Low
+901,Wifi is very slow in the Hyderabad office,Network,Medium
+902,payroll server is down and clients cannot access it Please help urgently.,Server,Low
+903,Database server not responding for SharePoint Please help urgently.,Server,Medium
+904,Account locked after too many attempts on Jira This is affecting my work.,Login,Medium
+905,Two factor code not arriving for inventory login Need this fixed asap.,Login,Low
+906,Error message appears when saving a record in inventory This is affecting my work.,Software Bug,High
+907,Error message appears when saving a record in CRM Started this morning.,Software Bug,High
+908,Database server not responding for billing Need this fixed asap.,Server,Medium
+909,inventory crashes when I click the export button Need this fixed asap.,Software Bug,Low
+910,VPN keeps disconnecting every few minutes Please help urgently.,Network,Medium
+911,Cannot send emails with large attachments This is affecting my work.,Email,Low
+912,CRM crashes when I click the export button,Software Bug,Low
+913,VPN keeps disconnecting every few minutes Started this morning.,Network,Medium
+914,"Need help, system is acting strange",Network,Medium
+915,Report in CRM shows wrong totals Please help urgently.,Software Bug,Medium
+916,Outlook is not receiving new emails,Email,Low
+917,HR portal crashes when I click the export button This is affecting my work.,Software Bug,Low
+918,Account locked after too many attempts on inventory,Login,High
+919,"Something is not working, please check",Server,High
+920,"Need help, system is acting strange",Email,Low
+921,No internet connection in the London office Need this fixed asap.,Network,High
+922,Cannot connect to the office network from Hyderabad office Need this fixed asap.,Network,Medium
+923,Disk space full on the CRM server Please help urgently.,Server,High
+924,Emails are going to the spam folder Need this fixed asap.,Email,Medium
+925,Emails are going to the spam folder This is affecting my work.,Email,Low
+926,SharePoint page does not load after the latest update Need this fixed asap.,Software Bug,Low
+927,No internet connection in the conference room This is affecting my work.,Network,Medium
+928,CRM page does not load after the latest update This is affecting my work.,Software Bug,Medium
+929,"Something is not working, please check",Email,Medium
+930,"Something is not working, please check",Server,Medium
+931,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,Low
+932,Cannot send emails with large attachments Started this morning.,Email,Medium
+933,Database server not responding for HR portal Please help urgently.,Server,High
+934,inventory server is down and clients cannot access it Need this fixed asap.,Server,High
+935,Wifi is very slow in the third floor Please help urgently.,Network,Low
+936,inventory crashes when I click the export button,Software Bug,Low
+937,Outlook is not receiving new emails This is affecting my work.,Email,Low
+938,SharePoint crashes when I click the export button Need this fixed asap.,Software Bug,High
+939,Two factor code not arriving for CRM login Need this fixed asap.,Login,Low
+940,Password reset link is not working for HR portal Please help urgently.,Login,Medium
+941,Two factor code not arriving for billing login Please help urgently.,Login,Low
+942,payroll page does not load after the latest update This is affecting my work.,Software Bug,Medium
+943,I cannot log in to my inventory account This is affecting my work.,Login,Medium
+944,Two factor code not arriving for SharePoint login Please help urgently.,Login,Medium
+945,billing page does not load after the latest update Need this fixed asap.,Software Bug,Low
+946,Cannot send emails with large attachments This is affecting my work.,Email,Low
+947,CRM crashes when I click the export button Started this morning.,Software Bug,Low
+948,Database server not responding for HR portal This is affecting my work.,Server,High
+949,Cannot connect to the office network from London office Started this morning.,Network,High
+950,Password reset link is not working for payroll Please help urgently.,Login,Medium
+951,I cannot log in to my payroll account This is affecting my work.,Login,Medium
+952,I cannot log in to my HR portal account Started this morning.,Login,Medium
+953,Password reset link is not working for payroll Need this fixed asap.,Login,Low
+954,Error message appears when saving a record in Jira Started this morning.,Software Bug,High
+955,Outlook is not receiving new emails,Email,Low
+956,Database server not responding for CRM,Server,Medium
+957,Account locked after too many attempts on Jira,Login,Medium
+958,Two factor code not arriving for payroll login Need this fixed asap.,Login,Low
+959,Two factor code not arriving for SharePoint login Please help urgently.,Login,Low
+960,Cannot connect to the office network from Hyderabad office,Network,High
+961,Wifi is very slow in the third floor Started this morning.,Network,Low
+962,"Need help, system is acting strange",Network,Medium
+963,Database server not responding for payroll,Server,Medium
+964,inventory server is down and clients cannot access it Please help urgently.,Server,Medium
+965,Cannot connect to the office network from London office,Network,Medium
+966,Error message appears when saving a record in billing Need this fixed asap.,Software Bug,Medium
+967,Wifi is very slow in the conference room Started this morning.,Network,High
+968,Cannot send emails with large attachments Please help urgently.,Email,Low
+969,High CPU usage on the billing production server Need this fixed asap.,Server,High
+970,VPN keeps disconnecting every few minutes Please help urgently.,Network,Medium
+971,Two factor code not arriving for billing login Started this morning.,Login,Medium
+972,High CPU usage on the CRM production server Please help urgently.,Server,High
+973,Account locked after too many attempts on inventory Need this fixed asap.,Login,Medium
+974,VPN keeps disconnecting every few minutes Started this morning.,Network,Medium
+975,Cannot connect to the office network from conference room Please help urgently.,Network,Low
+976,Error message appears when saving a record in payroll Please help urgently.,Software Bug,Low
+977,I cannot log in to my HR portal account Please help urgently.,Login,Medium
+978,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,Low
+979,payroll page does not load after the latest update Started this morning.,Software Bug,Medium
+980,Two factor code not arriving for Jira login Started this morning.,Login,Medium
+981,Outlook is not receiving new emails Started this morning.,Email,Low
+982,payroll crashes when I click the export button,Software Bug,Medium
+983,Outlook is not receiving new emails Started this morning.,Email,Low
+984,Report in billing shows wrong totals Started this morning.,Software Bug,Low
+985,Jira server is down and clients cannot access it Started this morning.,Server,High
+986,"Need help, system is acting strange",Software Bug,Medium
+987,Password reset link is not working for billing This is affecting my work.,Login,Medium
+988,Facing an issue since yesterday,Software Bug,Medium
+989,Cannot send emails with large attachments This is affecting my work.,Email,Low
+990,High CPU usage on the Jira production server,Server,High
+991,Account locked after too many attempts on CRM Need this fixed asap.,Login,Medium
+992,Shared mailbox is not visible in Outlook,Email,Medium
+993,No internet connection in the London office Please help urgently.,Network,Medium
+994,Account locked after too many attempts on Jira This is affecting my work.,Login,Medium
+995,No internet connection in the Hyderabad office Need this fixed asap.,Network,Medium
+996,Facing an issue since yesterday,Server,Low
+997,inventory crashes when I click the export button Please help urgently.,Software Bug,High
+998,Cannot connect to the office network from third floor Started this morning.,Network,Low
+999,I cannot log in to my payroll account Need this fixed asap.,Login,High
+1000,Cannot send emails with large attachments Please help urgently.,Email,Low
+1001,I cannot log in to my payroll account Need this fixed asap.,Login,Low
+1002,Outlook is not receiving new emails Started this morning.,Email,Low
+1003,Wifi is very slow in the London office Started this morning.,Network,High
+1004,Outlook is not receiving new emails This is affecting my work.,Email,Medium
+1005,SharePoint server is down and clients cannot access it Need this fixed asap.,Server,High
+1006,Password reset link is not working for CRM This is affecting my work.,Login,Medium
+1007,Cannot send emails with large attachments Need this fixed asap.,Email,Medium
+1008,I cannot log in to my billing account Started this morning.,Login,Medium
+1009,Emails are going to the spam folder Please help urgently.,Email,Low
+1010,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,Low
+1011,No internet connection in the Hyderabad office,Network,Medium
+1012,Jira crashes when I click the export button Need this fixed asap.,Software Bug,High
+1013,Report in HR portal shows wrong totals,Software Bug,High
+1014,Wifi is very slow in the Hyderabad office This is affecting my work.,Network,Low
+1015,Database server not responding for SharePoint,Server,High
+1016,SharePoint server is down and clients cannot access it Please help urgently.,Server,High
+1017,Disk space full on the billing server Please help urgently.,Server,Medium
+1018,SharePoint page does not load after the latest update Started this morning.,Software Bug,Medium
+1019,SharePoint crashes when I click the export button Need this fixed asap.,Software Bug,High
+1020,payroll server is down and clients cannot access it This is affecting my work.,Server,Low
+1021,Account locked after too many attempts on SharePoint This is affecting my work.,Login,Medium
+1022,Error message appears when saving a record in inventory Please help urgently.,Software Bug,Low
+1023,Emails are going to the spam folder,Email,High
+1024,Disk space full on the payroll server Started this morning.,Server,High
+1025,Database server not responding for payroll This is affecting my work.,Server,High
+1026,I cannot log in to my billing account Started this morning.,Login,Low
+1027,Emails are going to the spam folder This is affecting my work.,Email,Medium
+1028,VPN keeps disconnecting every few minutes Please help urgently.,Network,High
+1029,I cannot log in to my CRM account,Login,Low
+1030,Emails are going to the spam folder,Email,Medium
+1031,Emails are going to the spam folder Please help urgently.,Email,Low
+1032,Database server not responding for HR portal Started this morning.,Server,High
+1033,Password reset link is not working for HR portal,Login,Low
+1034,Outlook is not receiving new emails Need this fixed asap.,Email,Low
+1035,Database server not responding for inventory Please help urgently.,Server,Low
+1036,Account locked after too many attempts on inventory,Login,Medium
+1037,"Need help, system is acting strange",Network,Medium
+1038,I cannot log in to my CRM account Started this morning.,Login,Medium
+1039,Cannot connect to the office network from conference room This is affecting my work.,Network,Low
+1040,SharePoint server is down and clients cannot access it Need this fixed asap.,Server,Medium
+1041,"Need help, system is acting strange",Network,Medium
+1042,Facing an issue since yesterday,Software Bug,Medium
+1043,Error message appears when saving a record in payroll This is affecting my work.,Software Bug,Medium
+1044,Report in SharePoint shows wrong totals Started this morning.,Software Bug,Medium
+1045,Facing an issue since yesterday,Software Bug,High
+1046,Two factor code not arriving for SharePoint login This is affecting my work.,Login,Medium
+1047,High CPU usage on the inventory production server Started this morning.,Server,Medium
+1048,I cannot log in to my SharePoint account Need this fixed asap.,Login,Low
+1049,payroll page does not load after the latest update Need this fixed asap.,Software Bug,High
+1050,Cannot connect to the office network from conference room Please help urgently.,Network,Low
+1051,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,Medium
+1052,VPN keeps disconnecting every few minutes,Network,Medium
+1053,Emails are going to the spam folder Started this morning.,Email,High
+1054,Cannot connect to the office network from Hyderabad office Need this fixed asap.,Network,High
+1055,CRM crashes when I click the export button Please help urgently.,Software Bug,High
+1056,Outlook is not receiving new emails Please help urgently.,Email,Low
+1057,inventory page does not load after the latest update Please help urgently.,Software Bug,Medium
+1058,Wifi is very slow in the conference room Started this morning.,Network,Medium
+1059,inventory server is down and clients cannot access it Please help urgently.,Server,High
+1060,"Need help, system is acting strange",Server,High
+1061,"Need help, system is acting strange",Login,Medium
+1062,Database server not responding for SharePoint Please help urgently.,Server,High
+1063,Jira page does not load after the latest update Started this morning.,Software Bug,Medium
+1064,Error message appears when saving a record in Jira Started this morning.,Software Bug,Medium
+1065,Cannot connect to the office network from conference room Started this morning.,Network,Medium
+1066,No internet connection in the Hyderabad office,Network,High
+1067,Two factor code not arriving for Jira login Please help urgently.,Login,Low
+1068,Two factor code not arriving for SharePoint login Need this fixed asap.,Login,Low
+1069,inventory page does not load after the latest update Need this fixed asap.,Software Bug,Medium
+1070,Error message appears when saving a record in payroll Need this fixed asap.,Software Bug,Low
+1071,Password reset link is not working for Jira Started this morning.,Login,Low
+1072,Outlook is not receiving new emails This is affecting my work.,Email,Low
+1073,I cannot log in to my payroll account Started this morning.,Login,Low
+1074,"Need help, system is acting strange",Email,Low
+1075,I cannot log in to my Jira account Need this fixed asap.,Login,High
+1076,I cannot log in to my billing account Need this fixed asap.,Login,Low
+1077,Report in billing shows wrong totals This is affecting my work.,Software Bug,Medium
+1078,Database server not responding for Jira,Server,High
+1079,Jira crashes when I click the export button Need this fixed asap.,Software Bug,Low
+1080,I cannot log in to my payroll account This is affecting my work.,Login,High
+1081,Database server not responding for HR portal,Server,High
+1082,Password reset link is not working for Jira This is affecting my work.,Login,Low
+1083,No internet connection in the London office Need this fixed asap.,Network,Medium
+1084,I cannot log in to my payroll account Started this morning.,Login,Medium
+1085,Error message appears when saving a record in Jira Please help urgently.,Software Bug,High
+1086,Wifi is very slow in the conference room,Network,Medium
+1087,Two factor code not arriving for billing login Started this morning.,Login,Medium
+1088,Shared mailbox is not visible in Outlook Please help urgently.,Email,Low
+1089,Outlook is not receiving new emails Started this morning.,Email,High
+1090,CRM server is down and clients cannot access it Started this morning.,Server,Medium
+1091,Emails are going to the spam folder This is affecting my work.,Email,High
+1092,Two factor code not arriving for billing login Need this fixed asap.,Login,Medium
+1093,No internet connection in the Hyderabad office,Network,Medium
+1094,"Something is not working, please check",Login,Medium
+1095,Shared mailbox is not visible in Outlook This is affecting my work.,Email,Low
+1096,inventory server is down and clients cannot access it,Server,Medium
+1097,Cannot send emails with large attachments,Email,Low
+1098,Password reset link is not working for billing,Login,Low
+1099,Cannot connect to the office network from Hyderabad office Started this morning.,Network,High
+1100,Database server not responding for HR portal,Server,Medium
+1101,Disk space full on the billing server,Server,Low
+1102,Database server not responding for payroll,Server,High
+1103,Error message appears when saving a record in inventory Please help urgently.,Software Bug,High
+1104,payroll page does not load after the latest update Started this morning.,Software Bug,High
+1105,CRM server is down and clients cannot access it Started this morning.,Server,High
+1106,Password reset link is not working for Jira,Login,Low
+1107,Report in billing shows wrong totals Need this fixed asap.,Software Bug,Medium
+1108,SharePoint page does not load after the latest update Need this fixed asap.,Software Bug,Medium
+1109,"Need help, system is acting strange",Network,Medium
+1110,Report in HR portal shows wrong totals Started this morning.,Software Bug,Low
+1111,I cannot log in to my HR portal account,Login,Medium
+1112,Report in Jira shows wrong totals Please help urgently.,Software Bug,Low
+1113,Facing an issue since yesterday,Email,Low
+1114,Cannot connect to the office network from conference room Started this morning.,Network,Medium
+1115,Two factor code not arriving for Jira login Please help urgently.,Login,Medium
+1116,Password reset link is not working for billing,Login,Medium
+1117,Shared mailbox is not visible in Outlook,Email,Low
+1118,Account locked after too many attempts on SharePoint Started this morning.,Login,Medium
+1119,Two factor code not arriving for Jira login Need this fixed asap.,Login,Low
+1120,VPN keeps disconnecting every few minutes Started this morning.,Network,Low
+1121,I cannot log in to my payroll account,Login,Medium
+1122,Wifi is very slow in the Hyderabad office Started this morning.,Network,High
+1123,Outlook is not receiving new emails,Email,Medium
+1124,Error message appears when saving a record in CRM Started this morning.,Software Bug,High
+1125,Disk space full on the HR portal server Need this fixed asap.,Server,High
+1126,Cannot send emails with large attachments Need this fixed asap.,Email,Low
+1127,VPN keeps disconnecting every few minutes Started this morning.,Network,Low
+1128,No internet connection in the London office Need this fixed asap.,Network,Medium
+1129,Two factor code not arriving for SharePoint login,Login,Low
+1130,"Something is not working, please check",Software Bug,Low
+1131,Wifi is very slow in the third floor Please help urgently.,Network,High
+1132,Wifi is very slow in the third floor Started this morning.,Network,Medium
+1133,VPN keeps disconnecting every few minutes Started this morning.,Network,Low
+1134,Emails are going to the spam folder,Email,Low
+1135,Outlook is not receiving new emails Need this fixed asap.,Email,Medium
+1136,High CPU usage on the billing production server This is affecting my work.,Server,Low
+1137,Password reset link is not working for Jira Started this morning.,Login,Medium
+1138,VPN keeps disconnecting every few minutes This is affecting my work.,Network,Medium
+1139,Wifi is very slow in the third floor,Network,Medium
+1140,Password reset link is not working for payroll Started this morning.,Login,Medium
+1141,Cannot send emails with large attachments Need this fixed asap.,Email,Medium
+1142,Cannot send emails with large attachments Please help urgently.,Email,Low
+1143,I cannot log in to my payroll account Please help urgently.,Login,Medium
+1144,billing crashes when I click the export button,Software Bug,Medium
+1145,payroll page does not load after the latest update This is affecting my work.,Software Bug,Low
+1146,No internet connection in the conference room This is affecting my work.,Network,High
+1147,VPN keeps disconnecting every few minutes This is affecting my work.,Network,High
+1148,Cannot connect to the office network from third floor Please help urgently.,Network,Medium
+1149,Database server not responding for inventory Need this fixed asap.,Server,High
+1150,No internet connection in the third floor Need this fixed asap.,Network,High
+1151,Error message appears when saving a record in inventory Started this morning.,Software Bug,Medium
+1152,Facing an issue since yesterday,Server,High
+1153,Cannot connect to the office network from London office Need this fixed asap.,Network,Medium
+1154,VPN keeps disconnecting every few minutes,Network,Medium
+1155,billing crashes when I click the export button Started this morning.,Software Bug,Medium
+1156,Password reset link is not working for CRM Started this morning.,Login,Medium
+1157,Wifi is very slow in the Hyderabad office,Network,Low
+1158,Error message appears when saving a record in Jira Need this fixed asap.,Software Bug,High
+1159,Facing an issue since yesterday,Email,Medium
+1160,payroll page does not load after the latest update Started this morning.,Software Bug,Low
+1161,I cannot log in to my billing account Need this fixed asap.,Login,Medium
+1162,Account locked after too many attempts on Jira,Login,Low
+1163,Outlook is not receiving new emails,Email,Low
+1164,Two factor code not arriving for inventory login This is affecting my work.,Login,Medium
+1165,inventory server is down and clients cannot access it Please help urgently.,Server,Medium
+1166,Jira server is down and clients cannot access it Need this fixed asap.,Server,High
+1167,No internet connection in the conference room This is affecting my work.,Network,High
+1168,Emails are going to the spam folder This is affecting my work.,Email,Low
+1169,billing server is down and clients cannot access it Started this morning.,Server,Low
+1170,Outlook is not receiving new emails,Email,Low
+1171,Password reset link is not working for HR portal,Login,Medium
+1172,No internet connection in the London office Please help urgently.,Network,High
+1173,Outlook is not receiving new emails Need this fixed asap.,Email,Medium
+1174,Cannot connect to the office network from Hyderabad office This is affecting my work.,Network,Medium
+1175,"Something is not working, please check",Network,Medium
+1176,Shared mailbox is not visible in Outlook This is affecting my work.,Email,Low
+1177,billing page does not load after the latest update Need this fixed asap.,Software Bug,Medium
+1178,Wifi is very slow in the conference room Please help urgently.,Network,Low
+1179,Report in SharePoint shows wrong totals Please help urgently.,Software Bug,Medium
+1180,High CPU usage on the inventory production server Need this fixed asap.,Server,High
+1181,High CPU usage on the SharePoint production server Please help urgently.,Server,High
+1182,Wifi is very slow in the London office Started this morning.,Network,Medium
+1183,High CPU usage on the inventory production server This is affecting my work.,Server,High
+1184,Disk space full on the inventory server Need this fixed asap.,Server,High
+1185,billing server is down and clients cannot access it Please help urgently.,Server,Medium
+1186,Error message appears when saving a record in CRM This is affecting my work.,Software Bug,High
+1187,Error message appears when saving a record in SharePoint This is affecting my work.,Software Bug,Medium
+1188,I cannot log in to my payroll account This is affecting my work.,Login,Low
+1189,Password reset link is not working for billing,Login,Low
+1190,"Need help, system is acting strange",Server,High
+1191,No internet connection in the conference room Please help urgently.,Network,Low
+1192,Facing an issue since yesterday,Login,Medium
+1193,Two factor code not arriving for payroll login This is affecting my work.,Login,Low
+1194,Outlook is not receiving new emails Started this morning.,Email,Medium
+1195,Cannot connect to the office network from third floor This is affecting my work.,Network,Low
+1196,Account locked after too many attempts on HR portal Need this fixed asap.,Login,Medium
+1197,Two factor code not arriving for Jira login Started this morning.,Login,High
+1198,Disk space full on the Jira server Please help urgently.,Server,High
+1199,Cannot send emails with large attachments Started this morning.,Email,Medium
+1200,Outlook is not receiving new emails,Email,Low
+1201,Account locked after too many attempts on billing Need this fixed asap.,Login,Medium
+1202,Error message appears when saving a record in payroll Started this morning.,Software Bug,Low
+1203,SharePoint server is down and clients cannot access it Need this fixed asap.,Server,Low
+1204,Disk space full on the payroll server,Server,Medium
+1205,Cannot connect to the office network from conference room Started this morning.,Network,Medium
+1206,No internet connection in the Hyderabad office This is affecting my work.,Network,High
+1207,inventory crashes when I click the export button Need this fixed asap.,Software Bug,Medium
+1208,Report in Jira shows wrong totals,Software Bug,Medium
+1209,SharePoint server is down and clients cannot access it Please help urgently.,Server,Medium
+1210,Facing an issue since yesterday,Email,High
+1211,Error message appears when saving a record in HR portal,Software Bug,Medium
+1212,Database server not responding for CRM This is affecting my work.,Server,High
+1213,Outlook is not receiving new emails Please help urgently.,Email,Low
+1214,Password reset link is not working for inventory This is affecting my work.,Login,Medium
+1215,Database server not responding for CRM Please help urgently.,Server,High
+1216,Account locked after too many attempts on HR portal Started this morning.,Login,Low
+1217,High CPU usage on the CRM production server Please help urgently.,Server,Low
+1218,Cannot send emails with large attachments Started this morning.,Email,Medium
+1219,SharePoint crashes when I click the export button,Software Bug,Medium
+1220,Report in payroll shows wrong totals Need this fixed asap.,Software Bug,Low
+1221,Emails are going to the spam folder,Email,High
+1222,Password reset link is not working for Jira This is affecting my work.,Login,Low
+1223,VPN keeps disconnecting every few minutes,Network,Medium
+1224,Two factor code not arriving for CRM login,Login,High
+1225,I cannot log in to my billing account This is affecting my work.,Login,Low
+1226,"Need help, system is acting strange",Login,Medium
+1227,I cannot log in to my inventory account Need this fixed asap.,Login,Low
+1228,Wifi is very slow in the Hyderabad office Please help urgently.,Network,Medium
+1229,Database server not responding for HR portal Need this fixed asap.,Server,High
+1230,Outlook is not receiving new emails Need this fixed asap.,Email,Low
+1231,Wifi is very slow in the Hyderabad office,Network,High
+1232,Cannot connect to the office network from London office Started this morning.,Network,Medium
+1233,Account locked after too many attempts on billing Please help urgently.,Login,Low
+1234,Outlook is not receiving new emails,Email,Low
+1235,Error message appears when saving a record in billing This is affecting my work.,Software Bug,Medium
+1236,Outlook is not receiving new emails,Email,Low
+1237,Report in Jira shows wrong totals Please help urgently.,Software Bug,High
+1238,Shared mailbox is not visible in Outlook Started this morning.,Email,Low
+1239,Disk space full on the Jira server Started this morning.,Server,High
+1240,CRM crashes when I click the export button Started this morning.,Software Bug,Low
+1241,Jira crashes when I click the export button,Software Bug,High
+1242,Database server not responding for payroll,Server,High
+1243,Cannot connect to the office network from conference room Started this morning.,Network,High
+1244,Disk space full on the billing server Please help urgently.,Server,High
+1245,Report in billing shows wrong totals Please help urgently.,Software Bug,Medium
+1246,"Need help, system is acting strange",Network,Medium
+1247,Two factor code not arriving for Jira login Please help urgently.,Login,Low
+1248,Report in payroll shows wrong totals Need this fixed asap.,Software Bug,Low
+1249,"Something is not working, please check",Email,High
+1250,Shared mailbox is not visible in Outlook Started this morning.,Email,Medium
+1251,Report in SharePoint shows wrong totals,Software Bug,Medium
+1252,billing crashes when I click the export button This is affecting my work.,Software Bug,Medium
+1253,CRM crashes when I click the export button Need this fixed asap.,Software Bug,Low
+1254,High CPU usage on the billing production server Please help urgently.,Server,Medium
+1255,Disk space full on the SharePoint server Need this fixed asap.,Server,High
+1256,billing page does not load after the latest update Need this fixed asap.,Software Bug,Medium
+1257,Two factor code not arriving for inventory login Need this fixed asap.,Login,Low
+1258,Database server not responding for HR portal,Server,High
+1259,Facing an issue since yesterday,Email,Low
+1260,SharePoint server is down and clients cannot access it Started this morning.,Server,High
+1261,Account locked after too many attempts on billing,Login,Low
+1262,Wifi is very slow in the Hyderabad office,Network,High
+1263,High CPU usage on the CRM production server,Server,Medium
+1264,inventory page does not load after the latest update This is affecting my work.,Software Bug,Medium
+1265,I cannot log in to my HR portal account Need this fixed asap.,Login,Low
+1266,SharePoint crashes when I click the export button,Software Bug,Low
+1267,Wifi is very slow in the conference room This is affecting my work.,Network,Medium
+1268,SharePoint crashes when I click the export button This is affecting my work.,Software Bug,Medium
+1269,"Need help, system is acting strange",Server,High
+1270,Jira crashes when I click the export button Need this fixed asap.,Software Bug,Low
+1271,Disk space full on the billing server This is affecting my work.,Server,High
+1272,Account locked after too many attempts on inventory Started this morning.,Login,Medium
+1273,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,Medium
+1274,Cannot send emails with large attachments Need this fixed asap.,Email,Low
+1275,HR portal page does not load after the latest update Need this fixed asap.,Software Bug,Medium
+1276,Account locked after too many attempts on billing Please help urgently.,Login,Low
+1277,Wifi is very slow in the third floor Started this morning.,Network,Medium
+1278,Jira server is down and clients cannot access it Started this morning.,Server,High
+1279,High CPU usage on the HR portal production server Started this morning.,Server,Medium
+1280,No internet connection in the London office This is affecting my work.,Network,Medium
+1281,billing page does not load after the latest update Please help urgently.,Software Bug,Medium
+1282,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,High
+1283,VPN keeps disconnecting every few minutes,Network,Medium
+1284,I cannot log in to my HR portal account,Login,Low
+1285,billing crashes when I click the export button Please help urgently.,Software Bug,Medium
+1286,I cannot log in to my inventory account Started this morning.,Login,Medium
+1287,I cannot log in to my SharePoint account This is affecting my work.,Login,Low
+1288,Cannot send emails with large attachments Please help urgently.,Email,Low
+1289,Account locked after too many attempts on billing This is affecting my work.,Login,Low
+1290,"Need help, system is acting strange",Email,Low
+1291,HR portal server is down and clients cannot access it Started this morning.,Server,Medium
+1292,No internet connection in the third floor This is affecting my work.,Network,Low
+1293,"Need help, system is acting strange",Server,High
+1294,I cannot log in to my Jira account This is affecting my work.,Login,Medium
+1295,Emails are going to the spam folder Need this fixed asap.,Email,Medium
+1296,Cannot connect to the office network from third floor This is affecting my work.,Network,Medium
+1297,"Something is not working, please check",Server,Medium
+1298,High CPU usage on the billing production server Started this morning.,Server,Medium
+1299,I cannot log in to my SharePoint account Started this morning.,Login,Medium
+1300,Report in Jira shows wrong totals,Software Bug,Medium
+1301,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,Low
+1302,Shared mailbox is not visible in Outlook,Email,High
+1303,No internet connection in the third floor Please help urgently.,Network,Low
+1304,CRM server is down and clients cannot access it Please help urgently.,Server,High
+1305,Cannot send emails with large attachments This is affecting my work.,Email,Medium
+1306,Error message appears when saving a record in HR portal Need this fixed asap.,Software Bug,High
+1307,High CPU usage on the CRM production server This is affecting my work.,Server,High
+1308,Cannot connect to the office network from London office,Network,High
+1309,Password reset link is not working for CRM Please help urgently.,Login,Low
+1310,High CPU usage on the CRM production server Need this fixed asap.,Server,High
+1311,Error message appears when saving a record in CRM Please help urgently.,Software Bug,Low
+1312,Shared mailbox is not visible in Outlook Started this morning.,Email,Medium
+1313,Password reset link is not working for payroll This is affecting my work.,Login,Medium
+1314,SharePoint page does not load after the latest update Need this fixed asap.,Software Bug,High
+1315,Wifi is very slow in the London office Started this morning.,Network,Medium
+1316,No internet connection in the conference room This is affecting my work.,Network,Medium
+1317,No internet connection in the third floor,Network,Medium
+1318,Account locked after too many attempts on Jira Please help urgently.,Login,Medium
+1319,Report in CRM shows wrong totals Need this fixed asap.,Software Bug,Low
+1320,"Something is not working, please check",Login,Low
+1321,CRM crashes when I click the export button Need this fixed asap.,Software Bug,Low
+1322,Shared mailbox is not visible in Outlook Please help urgently.,Email,Low
+1323,"Something is not working, please check",Email,Medium
+1324,Disk space full on the HR portal server Please help urgently.,Server,Medium
+1325,Two factor code not arriving for payroll login,Login,High
+1326,"Something is not working, please check",Server,Medium
+1327,Report in Jira shows wrong totals Started this morning.,Software Bug,Low
+1328,Database server not responding for inventory Need this fixed asap.,Server,High
+1329,High CPU usage on the HR portal production server Please help urgently.,Server,High
+1330,Shared mailbox is not visible in Outlook Please help urgently.,Email,Low
+1331,I cannot log in to my billing account Please help urgently.,Login,Medium
+1332,CRM page does not load after the latest update This is affecting my work.,Software Bug,Medium
+1333,Shared mailbox is not visible in Outlook,Email,Low
+1334,Facing an issue since yesterday,Server,High
+1335,Wifi is very slow in the London office Need this fixed asap.,Network,High
+1336,Password reset link is not working for billing Please help urgently.,Login,Medium
+1337,Report in CRM shows wrong totals,Software Bug,Low
+1338,SharePoint crashes when I click the export button Please help urgently.,Software Bug,Medium
+1339,"Need help, system is acting strange",Login,Low
+1340,Report in inventory shows wrong totals This is affecting my work.,Software Bug,Low
+1341,Two factor code not arriving for HR portal login Please help urgently.,Login,Low
+1342,Account locked after too many attempts on HR portal,Login,Low
+1343,Shared mailbox is not visible in Outlook This is affecting my work.,Email,Medium
+1344,Cannot connect to the office network from Hyderabad office Please help urgently.,Network,High
+1345,Cannot connect to the office network from London office,Network,High
+1346,Disk space full on the Jira server Need this fixed asap.,Server,High
+1347,VPN keeps disconnecting every few minutes Need this fixed asap.,Network,Medium
+1348,Cannot connect to the office network from conference room Need this fixed asap.,Network,Medium
+1349,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,High
+1350,Cannot connect to the office network from Hyderabad office Need this fixed asap.,Network,Low
+1351,High CPU usage on the Jira production server Started this morning.,Server,High
+1352,Outlook is not receiving new emails Started this morning.,Email,Low
+1353,Two factor code not arriving for HR portal login Please help urgently.,Login,Low
+1354,Disk space full on the HR portal server Need this fixed asap.,Server,High
+1355,I cannot log in to my inventory account Started this morning.,Login,Low
+1356,Account locked after too many attempts on HR portal Need this fixed asap.,Login,Medium
+1357,I cannot log in to my CRM account Please help urgently.,Login,High
+1358,VPN keeps disconnecting every few minutes This is affecting my work.,Network,Medium
+1359,Disk space full on the SharePoint server Need this fixed asap.,Server,Medium
+1360,High CPU usage on the payroll production server,Server,High
+1361,Outlook is not receiving new emails,Email,High
+1362,Error message appears when saving a record in Jira Started this morning.,Software Bug,Low
+1363,HR portal page does not load after the latest update Started this morning.,Software Bug,Medium
+1364,"Something is not working, please check",Server,High
+1365,I cannot log in to my Jira account,Login,Medium
+1366,No internet connection in the London office Started this morning.,Network,Low
+1367,Emails are going to the spam folder Please help urgently.,Email,Medium
+1368,payroll crashes when I click the export button Started this morning.,Software Bug,High
+1369,inventory page does not load after the latest update Please help urgently.,Software Bug,Low
+1370,Disk space full on the CRM server,Server,Medium
+1371,Two factor code not arriving for billing login Need this fixed asap.,Login,High
+1372,Emails are going to the spam folder Started this morning.,Email,Low
+1373,payroll page does not load after the latest update Need this fixed asap.,Software Bug,High
+1374,Account locked after too many attempts on inventory This is affecting my work.,Login,Low
+1375,billing crashes when I click the export button Started this morning.,Software Bug,Low
+1376,Facing an issue since yesterday,Software Bug,High
+1377,Cannot connect to the office network from London office Need this fixed asap.,Network,Medium
+1378,Disk space full on the payroll server Started this morning.,Server,High
+1379,Report in SharePoint shows wrong totals Please help urgently.,Software Bug,Medium
+1380,Outlook is not receiving new emails Please help urgently.,Email,Low
+1381,Cannot connect to the office network from third floor Started this morning.,Network,Low
+1382,CRM server is down and clients cannot access it This is affecting my work.,Server,Medium
+1383,High CPU usage on the SharePoint production server,Server,High
+1384,High CPU usage on the CRM production server Started this morning.,Server,Medium
+1385,Database server not responding for SharePoint Need this fixed asap.,Server,High
+1386,Jira server is down and clients cannot access it Started this morning.,Server,Medium
+1387,CRM crashes when I click the export button Need this fixed asap.,Software Bug,Medium
+1388,Password reset link is not working for Jira Please help urgently.,Login,Low
+1389,Database server not responding for Jira Need this fixed asap.,Server,High
+1390,payroll crashes when I click the export button This is affecting my work.,Software Bug,Medium
+1391,No internet connection in the third floor,Network,Medium
+1392,Cannot connect to the office network from conference room Need this fixed asap.,Network,Low
+1393,Facing an issue since yesterday,Network,Low
+1394,Error message appears when saving a record in payroll Please help urgently.,Software Bug,Medium
+1395,Cannot connect to the office network from third floor Need this fixed asap.,Network,Medium
+1396,Disk space full on the payroll server Need this fixed asap.,Server,High
+1397,Facing an issue since yesterday,Login,Low
+1398,Error message appears when saving a record in billing Started this morning.,Software Bug,Low
+1399,Password reset link is not working for inventory Need this fixed asap.,Login,Medium
+1400,Database server not responding for Jira This is affecting my work.,Server,High
+1401,Password reset link is not working for Jira Started this morning.,Login,Low
+1402,Cannot connect to the office network from conference room Started this morning.,Network,Low
+1403,VPN keeps disconnecting every few minutes Started this morning.,Network,Low
+1404,Wifi is very slow in the Hyderabad office Need this fixed asap.,Network,High
+1405,Emails are going to the spam folder,Email,Medium
+1406,Account locked after too many attempts on payroll Started this morning.,Login,Low
+1407,Outlook is not receiving new emails This is affecting my work.,Email,Medium
+1408,Outlook is not receiving new emails Started this morning.,Email,Medium
+1409,billing server is down and clients cannot access it Please help urgently.,Server,High
+1410,Cannot send emails with large attachments This is affecting my work.,Email,Medium
+1411,Shared mailbox is not visible in Outlook,Email,Low
+1412,High CPU usage on the SharePoint production server Started this morning.,Server,Medium
+1413,Two factor code not arriving for SharePoint login,Login,Low
+1414,"Something is not working, please check",Login,Low
+1415,HR portal crashes when I click the export button Need this fixed asap.,Software Bug,Medium
+1416,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,High
+1417,Jira page does not load after the latest update Started this morning.,Software Bug,Low
+1418,No internet connection in the third floor Please help urgently.,Network,Low
+1419,Outlook is not receiving new emails Started this morning.,Email,Low
+1420,"Something is not working, please check",Software Bug,High
+1421,Outlook is not receiving new emails,Email,Low
+1422,Account locked after too many attempts on CRM,Login,Medium
+1423,Database server not responding for HR portal Started this morning.,Server,Low
+1424,Password reset link is not working for SharePoint,Login,Low
+1425,High CPU usage on the payroll production server,Server,High
+1426,I cannot log in to my SharePoint account Started this morning.,Login,High
+1427,HR portal page does not load after the latest update Started this morning.,Software Bug,Low
+1428,Cannot send emails with large attachments Started this morning.,Email,High
+1429,Report in CRM shows wrong totals Started this morning.,Software Bug,Medium
+1430,Wifi is very slow in the Hyderabad office Started this morning.,Network,High
+1431,High CPU usage on the Jira production server Need this fixed asap.,Server,High
+1432,Jira server is down and clients cannot access it Please help urgently.,Server,High
+1433,Outlook is not receiving new emails Started this morning.,Email,Low
+1434,Outlook is not receiving new emails,Email,Medium
+1435,High CPU usage on the SharePoint production server,Server,Medium
+1436,Shared mailbox is not visible in Outlook Started this morning.,Email,Low
+1437,Password reset link is not working for billing Need this fixed asap.,Login,Low
+1438,CRM server is down and clients cannot access it Need this fixed asap.,Server,High
+1439,No internet connection in the Hyderabad office Please help urgently.,Network,Medium
+1440,High CPU usage on the CRM production server Please help urgently.,Server,High
+1441,Account locked after too many attempts on billing This is affecting my work.,Login,High
+1442,Wifi is very slow in the third floor,Network,Low
+1443,Password reset link is not working for billing,Login,Medium
+1444,Facing an issue since yesterday,Server,High
+1445,Shared mailbox is not visible in Outlook Please help urgently.,Email,Medium
+1446,I cannot log in to my payroll account This is affecting my work.,Login,Low
+1447,Outlook is not receiving new emails Please help urgently.,Email,Medium
+1448,High CPU usage on the SharePoint production server Need this fixed asap.,Server,High
+1449,CRM page does not load after the latest update Started this morning.,Software Bug,High
+1450,Cannot send emails with large attachments Started this morning.,Email,Medium
+1451,Disk space full on the HR portal server Need this fixed asap.,Server,High
+1452,Cannot send emails with large attachments This is affecting my work.,Email,Medium
+1453,I cannot log in to my SharePoint account Need this fixed asap.,Login,Medium
+1454,High CPU usage on the inventory production server This is affecting my work.,Server,High
+1455,Disk space full on the HR portal server This is affecting my work.,Server,Low
+1456,Database server not responding for CRM,Server,High
+1457,Outlook is not receiving new emails Started this morning.,Email,Medium
+1458,Shared mailbox is not visible in Outlook Need this fixed asap.,Email,Medium
+1459,I cannot log in to my inventory account Started this morning.,Login,Low
+1460,Two factor code not arriving for SharePoint login Started this morning.,Login,Medium
+1461,VPN keeps disconnecting every few minutes This is affecting my work.,Network,Medium
+1462,No internet connection in the Hyderabad office This is affecting my work.,Network,Medium
+1463,Database server not responding for SharePoint Please help urgently.,Server,Medium
+1464,HR portal crashes when I click the export button Need this fixed asap.,Software Bug,Medium
+1465,"Need help, system is acting strange",Network,High
+1466,Report in inventory shows wrong totals Please help urgently.,Software Bug,Low
+1467,Cannot send emails with large attachments,Email,High
+1468,No internet connection in the conference room Please help urgently.,Network,Medium
+1469,Account locked after too many attempts on Jira,Login,Medium
+1470,SharePoint crashes when I click the export button Started this morning.,Software Bug,Medium
+1471,billing page does not load after the latest update Need this fixed asap.,Software Bug,Medium
+1472,Password reset link is not working for CRM Started this morning.,Login,Medium
+1473,Outlook is not receiving new emails This is affecting my work.,Email,Medium
+1474,I cannot log in to my Jira account Started this morning.,Login,Low
+1475,Password reset link is not working for payroll This is affecting my work.,Login,Low
+1476,I cannot log in to my CRM account Started this morning.,Login,Medium
+1477,Account locked after too many attempts on SharePoint Please help urgently.,Login,Medium
+1478,Account locked after too many attempts on SharePoint This is affecting my work.,Login,Medium
+1479,Outlook is not receiving new emails,Email,Medium
+1480,CRM crashes when I click the export button Started this morning.,Software Bug,Medium
+1481,SharePoint server is down and clients cannot access it,Server,High
+1482,"Need help, system is acting strange",Software Bug,Low
+1483,"Need help, system is acting strange",Software Bug,Medium
+1484,Account locked after too many attempts on SharePoint Started this morning.,Login,Low
+1485,Two factor code not arriving for payroll login Started this morning.,Login,Low
+1486,inventory page does not load after the latest update This is affecting my work.,Software Bug,Medium
+1487,Account locked after too many attempts on inventory,Login,Low
+1488,"Need help, system is acting strange",Login,Medium
+1489,Password reset link is not working for inventory Need this fixed asap.,Login,Low
+1490,Disk space full on the Jira server Please help urgently.,Server,High
+1491,VPN keeps disconnecting every few minutes This is affecting my work.,Network,Medium
+1492,Emails are going to the spam folder Please help urgently.,Email,Low
+1493,Report in HR portal shows wrong totals,Software Bug,Low
+1494,Cannot send emails with large attachments Need this fixed asap.,Email,Low
+1495,Shared mailbox is not visible in Outlook Please help urgently.,Email,Medium
+1496,Wifi is very slow in the third floor Started this morning.,Network,Medium
+1497,Emails are going to the spam folder Started this morning.,Email,Medium
+1498,Disk space full on the SharePoint server Started this morning.,Server,High
+1499,No internet connection in the London office Started this morning.,Network,Medium
+1500,Shared mailbox is not visible in Outlook Started this morning.,Email,Medium
